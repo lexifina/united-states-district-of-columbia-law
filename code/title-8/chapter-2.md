@@ -1,0 +1,55 @@
+# D.C. Code Title 8, Chapter 2 — Drainage of Lots.
+
+## § 8-201 Lots to be drained into public sewers and connected with water mains.
+
+Each original lot or subdivisional lot situated on any street in the District of Columbia where there is a public sewer shall be connected with said sewer in such manner that any and all of the drainage of such lot, whether water or liquid refuse of any kind, except human urine and fecal matter, shall flow into said sewer; and if such original lot or subdivisional lot is situated on any street in said District where there is a public sewer and water main, such original lot or subdivisional lot shall be connected with said sewer and also with said water main in such manner that any and all of the drainage of such lot, whether water or liquid refuse of any kind shall flow into said sewer; provided, that the connections required to be made by this section shall be made under the following conditions:
+
+(1) When there is on any such original lot or subdivisional lot aforesaid any building used or intended to be used as a dwelling, or in which persons are employed or intended to be employed in any manufacture, trade, or business, or any stable, shed, pen, or place where cows, horses, mules, or other animals are kept, then, and in that instance, such original lot or subdivisional lot shall be connected with a public sewer and water main or with a public sewer, as may be required with this section; and
+
+(2) Whenever there is no such building, stable, shed, pen, or place, as aforesaid, on such original lot or subdivisional lot, then such lot shall be required to be connected with a public sewer only when it has been certified by the Director of the Department of Human Services of said District that such connection is necessary to public health.
+
+## § 8-202 Notice of connection requirement.
+
+It shall be the duty of the Mayor of the District of Columbia to notify the owner or owners of every lot required by § 8-201 to be connected with a public sewer or water main, as the case may be, to so connect such lot, the work to be done in accordance with the regulations governing plumbing and house drainage in said District.
+
+## § 8-203 Failure to make required connections.
+
+If the owner or owners of any such lot neglect or refuse to make such connections as are required by § 8-201 within 30 days after the receipt of such notice, such owner or owners shall be deemed guilty of a misdemeanor, and shall, on conviction in the Superior Court of the District of Columbia, be punished by a fine of not less than $1 nor more than $5 for each day he, she, or they fail or neglect to make such connections. Civil fines, penalties, and fees may be imposed as alternative sanctions if the owners of any lots neglect or refuse to make the connections required by § 8-201 within 30 days after the receipt of the notice, pursuant to Chapter 18 of Title 2. Adjudication of any infraction shall be pursuant to Chapter 18 of Title 2.
+
+## § 8-204 Nonresident lot owner; notice; failure to make connections; cost of connections.
+
+In case the owner or owners of any such lot be a nonresident or nonresidents of the District of Columbia, or cannot be found therein, then, and in that case, the Mayor of the District of Columbia shall give notice, by publication twice a week for 2 weeks in some daily newspaper published in the City of Washington to such owner, directing the connection of such lot with such public sewer or with such public sewer and water main, as the case may be; provided, however, that if the residence or place of abode of the said nonresident lot owner be known or can be ascertained on reasonable inquiry, then, and in that case, a copy of the aforesaid notice shall be mailed to said nonresident, addressed to him in his proper name at his said place of residence or abode, with legal postage prepaid; and in case such owner or owners shall fail or neglect to comply with the notice aforesaid within 30 days it shall be the duty of said Mayor to cause such connection to be made, the expense to be paid out of the emergency fund; such expense, with necessary expense of advertisement, shall be assessed as a tax against such lot, which tax shall be carried on the regular tax roll of the District of Columbia, and shall be collected in the manner provided for the collection of other taxes.
+
+## § 8-205 Definitions; repair, maintenance, and renewal of water service pipes and building sewers; compensation to property owners; false claims for compensation; severability.
+
+(a) For the purpose of this section, certain words and terms are defined as follows:
+
+  (1) “Parking” means that area of public space which lies between the property line and the edge of the actual or planned sidewalk which is nearer to such property line, as such property line and sidewalk are shown on the records of the Surveyor of the District of Columbia.
+
+  (2) “Property” means real property.
+
+  (3) “Property line” means the line beyond which a private property owner has no legal or vested property rights in any fronting or abutting public space or street; the line of demarcation between privately owned property and any public space or street as may be shown on the records of the Surveyor of the District of Columbia.
+
+  (4) “Public space” means all the publicly owned property between lines on a street, as such property lines are shown on the records of the Surveyor of the District of Columbia, and includes any roadway, tree space, sidewalk, or parking between such property lines.
+
+  (5) “Street” means a public highway as shown on the records of the Surveyor of the District of Columbia whether designated as a street, alley, avenue, freeway, road, drive, lane, place, boulevard, parkway, circle, or by some other term.
+
+(b) The District of Columbia Water and Sewer Authority of the District of Columbia is authorized to repair and maintain and, where necessary, to renew all water service pipes and building sewers from the water main or the public sewer to the property line of each lot in the District of Columbia required to be so connected by § 8-201 at the costs of such owner or owners and to perform all such repairs, as are necessary, to maintain or improve any roadway, alley, minor street, highway or other public space above such repaired or renewed water service pipes or building sewers. The District of Columbia Water and Sewer Authority, where he deems such action necessary, may also perform maintenance or repair work on private property, in which case, the cost, including overhead expense, shall be paid by the property owner. The cost of any repair or maintenance work on water service pipes or building sewers beyond the property line away from the house or structure, made necessary by the negligence or through the action of a property owner or tenant as reasonably determined by the District of Columbia Water and Sewer Authority, shall be charged to the property owner.
+
+(b-1)
+
+  (1) The District of Columbia Water and Sewer Authority is authorized to install individual water meters and appurtenances and perform related excavation and restoration work for dwelling units at Danbury Station on the north side of Danbury Street, S.W., addresses 3 to 177, on the east side of Martin Luther King, Jr. Avenue, S.W., addresses 4250 to 4258, and on the west side of South Capitol Street, S.W., addresses 4275 to 4289.
+
+  (2) The District of Columbia Water and Sewer Authority shall not commence work authorized by paragraph (1) of this subsection until funds necessary to satisfy all costs, reserves, and expenses attributable to the work are received from the Department of Energy and Environment or other sources.
+
+(c) The District of Columbia Water and Sewer Authority is further authorized and directed to compensate property owners for any and all expenses incurred at the direction of the District of Columbia for the direct repair of water service pipes or building sewers within the past 3 years from March 29, 1977; provided, that such repairs at the time of their performances have met the requirements of subsection (b) of this section. Compensation shall be in the form of payment or the removal of a lien or assessment against such property by the District of Columbia only to owners who establish under the requirements of subsection (e) of this section proof of actual payment of repairs under a permit issued by the District of Columbia. All rights to compensation under the terms of this subsection shall terminate 2 years from March 29, 1977.
+
+(d) All prior year compensation payments authorized by subsection (c) of this section and all work required to be done in the repair, maintenance, or renewal of water service pipes and building sewer as authorized under subsection (b) of this section, including surface repair works, shall be paid from the Water and Sewer Authority Enterprise Fund established by § 34-2202.07.
+
+(e) Before compensation is granted, the District of Columbia Water and Sewer Authority shall determine whether the repair, made under a permit issued by the District of Columbia, would have been authorized under subsection (b) of this section, noting such other pertinent findings of fact as he deems necessary. If the District of Columbia Water and Sewer Authority determines that the repair work would have been eligible under subsection (b) of this section had it been in effect at the time of repair, he shall compensate any person, who was the property owner at the time the repairs were made, for the cost of such repairs, provided such owner can establish proof of payment for the cost of the repairs to the reasonable satisfaction of the District of Columbia Water and Sewer Authority up to the full value thereof for each separate occurrence.
+
+(f) Any person who by means of false statement, or impersonation, or by other fraudulent device obtains or attempts to obtain or any person who knowingly aids or abets such person in obtaining or attempting to obtain: (1) Any award or payment of compensation under the provisions of this section to which he is not entitled; or (2) a larger amount or greater relief in compensation than that to which he is entitled; shall be guilty of a misdemeanor and shall be sentenced to pay a fine of not more than $500 or imprisoned not to exceed 1 year, or both. Prosecutions under the provisions of this subsection shall be in the name of the District of Columbia by the Office of the Corporation Counsel.
+
+(g) The District of Columbia Water and Sewer Authority is further authorized to prescribe rules and regulations governing the maintenance and repair of such water service pipes and building sewers by the District of Columbia and the compensation of property owners by the District of Columbia for eligible prior year repairs of water service pipes, building sewers and the roadway above such water service pipes and sewers.
+
+(h) If any section, subsection, or provision of this chapter is held to be unconstitutional or invalid, such unconstitutionality or invalidity shall not affect the remaining sections, subsections, or provisions of this chapter.
