@@ -1,0 +1,25 @@
+# D.C. Code Title 31, Chapter 45 — Foreign and Alien Life Companies.
+
+## § 31-4501 Filing requirements; approval by Commissioner of certain conditions.
+
+(a) A foreign or alien insurance company desiring to transact business in the District shall file with the Commissioner:
+
+  (1) Its application for certificate of authority, stating the kind or kinds of insurance it proposes to transact;
+
+  (2) A copy of its charter, articles of incorporation, or deed or settlement, certified by the official who is required to keep or record the same in the state under whose laws the company is incorporated, or if organized under the laws of a foreign government, province, or state, by the proper official of such government, province, or state;
+
+  (3) A copy of its bylaws, or regulations, if any, certified to by the secretary of the company;
+
+  (4) Copies of the policies it is issuing or proposes to issue and of the applications therefor;
+
+  (5) Proof of compliance with the service of process requirements of § 31-202; and
+
+  (6) A statement of its financial condition and business, in form as prescribed by law for annual statements, signed and sworn to by the president and secretary or other principal officers of the company. If an alien company, the statement shall comprise only its condition and business in the United States, and shall be signed and sworn to by its United States manager.
+
+(b) It shall satisfy the Commissioner that the company is duly organized under the laws of the state, province, or government under whose laws it professes to be organized, and authorized to do the business it is transacting or proposes to transact, and that its name is not identical with, nor so similar to, that of another company organized prior to the organization of the applying company as to lead to confusion.
+
+(c) It shall satisfy the Commissioner that its funds are invested in accordance with the laws of its domicile and in securities or property which afford a degree of financial security substantially equal to that required for similar domestic companies, and, if a stock company, that it has paid-up capital and surplus at least equal to the capital and surplus required of domestic stock companies, or, if a mutual company, that it has a surplus at least equal to that required by this subdivision for domestic mutual companies.
+
+## § 31-4502 Alien companies; trustees; examinations; financial statements.
+
+The directors of an alien company may appoint citizens or corporations of the United States, approved by the Commissioner, as its trustees to hold funds and assets in trust for the benefit of the policyholders and creditors of the company in the United States. A certified copy of the record of such appointment and of the deed of trust shall be filed with the Commissioner, who may examine such trustees and any officers and agents, books, and papers of the company in the same manner as he may examine officers, agents, books, papers, and affairs of insurance companies. The funds and assets so held by such trustees shall, with the deposits otherwise made by the company and the funds and assets held by the company in the United States for the benefit of its policyholders and creditors in the United States, constitute the assets of the company for the purpose of making its financial statements required by this subdivision.
