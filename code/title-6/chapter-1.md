@@ -1,0 +1,125 @@
+# D.C. Code Title 6, Chapter 1 — National Capital Housing Authority.
+
+## § 6-101.01 Declaration of policy; acquisition of property; improvements; sale, lease, or management; loans by Authority.
+
+(a) It is hereby declared to be a matter of legislative determination that the conditions existing in the District of Columbia with respect to the use of buildings in alleys as dwellings for human habitation are injurious to the public health, safety, morals, and welfare; and it is hereby declared to be the policy of the United States to protect and promote the welfare of the inhabitants of the seat of the government by eliminating all such injurious conditions by employing all means necessary and appropriate for the purpose; and control by regulatory processes having proved inadequate and insufficient to remedy the evils, it is in the judgment of Congress necessary to acquire property in the District of Columbia by gift, purchase, or the use of eminent domain in order to effectuate the declared policy by the discontinuance of the use for human habitation in the District of Columbia of buildings in alleys, and thereby to eliminate the communities in the inhabited alleys in said District, and to provide decent, safe, adequate, and sanitary habitations for persons or families substantially equal in number to those who are to be deprived of habitation by reason of the demolition of buildings under the terms of this subchapter, and to prevent an acute shortage of decent, safe, adequate, and sanitary dwellings for persons of low income, and to carry out the policy declared in the Act approved May 18, 1918, as amended, of caring for the alley population in the District of Columbia, and to that end it is necessary to enact the provisions hereinafter set forth.
+
+(b) In order to remedy the conditions and evils hereinbefore recited and to carry out the policy hereinbefore declared, the Mayor of the District of Columbia is hereby authorized and empowered to acquire by purchase, gift, condemnation, or otherwise:
+
+  (1) Any land, building, or structures, or any interest therein, situated in or adjacent to any inhabited alley in the District of Columbia;
+
+  (2) Any land, buildings, or structures, or any interest therein, within any square containing an inhabited alley, the acquisition of which is reasonably necessary for utilization, by replatting, improvement, or otherwise, pursuant to the provisions of this subchapter and subchapter II of this chapter, of any property acquired under paragraph (1) of this subsection; and
+
+  (3) Any other land, together with any structures that may be located thereon, in the District of Columbia that may be necessary to provide decent, safe, adequate, and sanitary housing accommodations for persons or families substantially equal in number to those who are to be deprived of habitation by reason of the demolition of buildings pursuant to the provisions of this title.
+
+(c) The Authority is authorized and empowered to replat any land acquired under this subchapter and subchapter II of this chapter; to pave or repave any street or alley thereon; to construct sewers and watermains therein; to install streetlights thereon; to demolish, move, or alter any buildings or structures situated thereon and erect such buildings or structures thereon as deemed advisable; provided, however, that the same shall be done and performed in accordance with the laws and municipal regulations of the District of Columbia applicable thereto.
+
+(d) The Authority is hereby authorized and empowered to lease, rent, maintain, equip, manage, exchange, sell, or convey any such lands, buildings, or structures acquired under this title for such amounts and upon such terms and conditions as it may determine; provided, that sales of real property shall be made at public sale to the highest responsible bidder on terms satisfactory to the Authority after advertising for 3 consecutive weeks in at least 1 daily newspaper of general circulation published in the District of Columbia; provided, however, that the Authority may, without advertising, sell such property to a quasi-public institution or agency not organized or operated for private profit at not less than the cost of such property to the Authority, including improvements; and provided further, that if any such lands, buildings, or structures are required for the purposes of the United States or of the District of Columbia, they may be transferred thereto upon payment to the Authority of the reasonable value thereof.
+
+(e) The Authority is authorized and empowered to aid in providing, equipping, managing, and maintaining houses and other buildings, improvements, and general community utilities on the property acquired under the provisions of this title, by loans, upon such terms and conditions as it may determine, to limited dividend corporations whose dividends do not exceed 6 per centum per annum, or to home owners to enable such corporations or home owners to acquire and develop sites on the property; provided, however, that no loan shall be made at a lower rate of interest than 5% per annum, and that all such loans shall be secured by reserving a 1st lien on the property involved for the benefit of the United States.
+
+## § 6-101.02 National Capital Housing Authority — Designation of agency; powers generally; approval of plans; condemnation proceedings.
+
+(a) The Mayor of the District of Columbia may designate, for the purpose of carrying out the provisions of this subchapter and subchapter II of this chapter, such official or agency of the government of the United States or of the District of Columbia (hereinafter referred to as “the Authority”) as in his judgment is deemed necessary or advantageous, and the Authority shall have or obtain all powers necessary or appropriate therefor, including the employment of necessary personal services; but:
+
+  (1) All plans for replatting and/or method of condemnation under the provisions of this subchapter and subchapter II of this chapter, shall be submitted to and receive the written approval of the National Capital Planning Commission and of the Mayor of the District of Columbia; provided, however, that:
+
+    (A) Failure of the National Capital Planning Commission or of the Mayor of the District of Columbia to formally approve or disapprove in writing within 60 days after a plan has been submitted shall be equivalent to a formal approval; and
+
+    (B) Disapproval shall be accompanied by a written statement giving all the reasons for disapproval; and
+
+  (2) Any plan which shall involve action by any department, bureau, or agency of the United States or of the District of Columbia shall be made after consultation with such department, bureau, or agency.
+
+(b) In the event condemnation proceedings are required to carry out the provisions of this subchapter and subchapter II of this chapter, the same shall be conducted in accordance with the provisions of Chapter 13 of Title 16.
+
+(c) If the Authority determines in the case of any alley that it will be more advantageous to proceed in accordance with §§ 9-202.01 and 9-202.02, the Mayor of the District of Columbia shall be notified of such determination and proceedings shall then be had as provided in such sections for alleys and minor streets, except that if the total amount of damages awarded by the jury and the cost and expenses of the proceedings be in excess of the total amount of the assessment for benefits, such excess shall be borne and paid by the Authority.
+
+## § 6-101.03 National Capital Housing Authority — Appropriations; power to borrow money; temporary architectural and engineering services.
+
+(a) The Mayor is hereby authorized, in his discretion, to make immediately available to the Authority for its lawful uses and as needed, from the allocation made from the appropriation to carry out the purposes of the National Industrial Recovery Act, contained in the Fourth Deficiency Act, fiscal year 1933, now carried under the title, “National Industrial Recovery, Federal Emergency Administration of Public Works, Housing, 1933-1935,” symbol 03/5666, not to exceed $500,000 of any amount thereof dedicated for low-cost housing and slum-clearance projects in the District of Columbia, to be set aside in the Treasury and be known as “Conversion of Inhabited Alleys Fund” (hereinafter referred to as the “Fund”).
+
+(b) The Authority is hereby authorized and empowered to borrow such moneys from individuals or private corporations as may be secured by the property and assets acquired under the provisions of this subchapter and subchapter II of this chapter, and such moneys, together with all receipts from sales, leases, or other sources, shall be deposited in the Fund and shall be available for the purposes of this subchapter and subchapter II of this chapter. The Authority is hereby authorized and empowered to accept gifts of money from private sources; to borrow from the Treasury of the United States not to exceed $1,000,000 in the fiscal year ending June 30, 1939, and a like sum in each of the 4 succeeding fiscal years, upon such terms and conditions as the Mayor may deem advisable, and appropriations for such purpose are hereby authorized out of the general fund of the Treasury; provided, that the Authority shall be obligated for the payment of interest at the going federal rate as defined in the United States Housing Act of 1937 [42 U.S.C. § 1437 et seq.].
+
+(c) The Fund shall be available annually in such amount as may be specified in the annual appropriation acts.
+
+(d) In carrying out the provisions of this subchapter and subchapter II of this chapter, the Authority is hereby authorized and empowered:
+
+  (1) To purchase books of reference, directories, and periodicals that are necessary in connection with its work; and
+
+  (2) To secure architectural and engineering services on specific projects; provided, that this authorization shall not apply to the employment of architects and engineers by the Authority on a permanent basis.
+
+## § 6-101.04 National Capital Housing Authority — Annual report — Proposals for operations of succeeding fiscal year.
+
+The objects set forth in § 6-101.01 shall be accomplished as rapidly as feasible and to this end the Authority shall, in each annual report, set forth what it proposes to do during the next succeeding fiscal year.
+
+## § 6-101.05 National Capital Housing Authority — Annual report — Account of operations of preceding fiscal year.
+
+(a) The Authority shall make a report to the Mayor of the District of Columbia, which he shall transmit to Congress at the beginning of each regular session, giving a full and detailed account of all operations under the provisions of this subchapter and subchapter II of this chapter, for the preceding fiscal year, including an itemization of all properties purchased during such fiscal year, setting forth the assessed value of such properties, together with the purchase price therefor.
+
+(b) Upon completion of the work contemplated by this subchapter and subchapter II of this chapter, the Mayor of the District of Columbia shall submit a complete report to Congress giving a full and detailed account of all operations for the entire period of operation. If such work is not completed by July 1, 1944, the Mayor of the District of Columbia shall, on July 1, 1944, or at the opening of the next regular session of Congress after such date, make a report to Congress covering the operations under this subchapter and subchapter II of this chapter, for the entire period to July 1, 1944, including a statement of what further work remains to be done, and recommendation for further legislation if in his opinion such legislation is necessary.
+
+(c) It is hereby declared to be the purpose and intent of Congress that the objects set forth in § 6-101.01 shall be accomplished, if possible, on or before July 1, 1944, except that loans made under this subchapter and subchapter II of this chapter, may run for periods extending beyond such time.
+
+## § 6-101.06 Publication of notice to owners of alley dwellings.
+
+There shall be published 3 times each year during the month of January in a newspaper of general circulation published in the District of Columbia a notice to owners and tenants of alley dwellings and of other property in squares containing inhabited alleys that alley dwellings in such squares may be demolished, removed, or vacated, and that the squares may be replatted on or before July 1, 1955.
+
+## § 6-101.07 Definitions.
+
+As used in this subchapter and subchapter II of this chapter:
+
+(1) The term “alley” means:
+
+  (A) Any court, thoroughfare, or passage, private or public, less than 30 feet wide at any point; and
+
+  (B) Any court, thoroughfare, or passage, private or public, 30 feet or more in width, that does not open directly with a width of at least 30 feet upon a public street that is at least 40 feet wide from building line to building line.
+
+(2) The term “inhabited alley” means an alley in or appurtenant to which there are 1 or more alley dwellings.
+
+(3) The term “alley dwelling” means any dwelling fronting upon or having its principal means of ingress from an alley. This definition does not include an accessory building, such as a garage, with living rooms for servants or other employees, if the principal entrance to the living rooms of the accessory building is from the street property to which it is accessory.
+
+(4) The term “dwelling” means any building or structure used or designed to be used in whole or in part as a living or a sleeping place by 1 or more human beings.
+
+(5) The term “person” includes any individual, partnership, corporation, or association.
+
+## § 6-102.01 “Housing project” and “development” defined.
+
+As used in this subchapter:
+
+(1) The term “housing project” shall mean any low-rent housing (as defined in the United States Housing Act of 1937 [42 U.S.C. § 1437 et seq.]), the development or administration of which is assisted by the United States Department of Housing and Urban Development.
+
+(2) The term “development” shall mean any or all undertakings necessary for planning, financing (including payment of carrying charges), land acquisition, demolition, construction, or equipment, in connection with a housing project, but not beyond the point of physical completion.
+
+## § 6-102.02 Housing projects; powers of Authority.
+
+In addition to its other powers, the Authority shall have the power to acquire sites for and to prepare, carry out, acquire, lease, and operate housing projects, as defined in § 6-102.01, and to construct or provide for the construction, reconstruction, improvement, alteration, or repair of any such housing project, or any part thereof, in the District of Columbia.
+
+## § 6-102.03 Authority considered a public housing agency.
+
+For the purposes of this subchapter, the Authority shall be considered a public housing agency within the meaning of, and to carry out the purposes of, the United States Housing Act of 1937 [42 U.S.C. § 1437 et seq.]; and as such, the Authority is empowered to borrow money or accept contributions, grants or other financial assistance from the United States Housing Authority for or in aid of any housing project in the District of Columbia, in accordance with the United States Housing Act of 1937 to take over or lease or manage any such housing project or undertaking constructed, owned, or operated by the United States Department of Housing and Urban Development and to those ends to comply with such conditions and enter into such mortgages, trust indentures, leases, or agreements as may be necessary, convenient, or desirable; provided, that the tax exemption of the property of the Authority shall be deemed a contribution by the District of Columbia in accordance with the local contributions requirements of § 1437 et seq. of Title 42, United States Code. It is the purpose and intent of this subchapter to authorize the Authority to do any and all things necessary to secure the financial aid of the United States Department of Housing and Urban Development in the undertaking, construction, maintenance, or operation in the District of Columbia of any housing project by the Authority.
+
+## § 6-102.04 Housing projects; contributions by District.
+
+For the purpose of aiding and cooperating in the planning, undertaking, construction, or operation of housing projects, the District of Columbia, or any department, instrumentality, or agency thereof, may, upon such terms, with or without consideration, as it may determine, as a contribution:
+
+(1) Dedicate, sell, convey, or lease any needed property to the Authority;
+
+(2) Cause parks, playgrounds, or recreational, community, educational, water, sewer, or drainage facilities, or any other works which it is otherwise empowered to undertake, to be furnished adjacent to or in connection with housing projects;
+
+(3) Furnish, dedicate, close, pave, install, grade, regrade, plan, or replan streets, roads, roadways, alleys, sidewalks, or other places which it is otherwise empowered to undertake;
+
+(4) Enter into agreements with the Authority respecting action to be taken pursuant to any of the powers granted by this subchapter and subchapter I of this chapter;
+
+(5) Cause services of a character which it is otherwise empowered to furnish to be furnished to the Authority;
+
+(6) Enter into agreements with the Authority respecting the elimination of unsafe, insanitary, or unfit dwellings; and
+
+(7) Do any and all things necessary or convenient to aid and cooperate in the planning, undertaking, construction, or operation of such housing projects.
+
+## § 6-102.05 Loans by District authorized.
+
+The Mayor of the District of Columbia is hereby authorized to lend to the Authority such amounts as may be necessary to enable the Authority to comply with the provisions of the United States Housing Act of 1937 [42 U.S.C. § 1437 et seq.] and appropriations for such purpose are hereby authorized out of the revenues of the District of Columbia, and the Authority is empowered to accept such loans.
+
+## § 6-103.01 Low-rent public housing projects.
+
+All projects now operated and maintained by the National Capital Housing Authority pursuant to subchapter I of this chapter are deemed to be low-rent housing projects and may be consolidated, pursuant to § 1437 et seq. of Title 42, United States Code, into any contract for annual contributions covering projects maintained and operated pursuant to subchapter II of this chapter.
