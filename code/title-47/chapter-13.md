@@ -1,0 +1,233 @@
+# D.C. Code Title 47, Chapter 13 — Real Property Tax Sales.
+
+## § 47-1301 Delinquent taxes — List; notice of sale; public auction.
+
+(a) The Assessor of the District of Columbia shall prepare a list of all taxes on real property in the District subject to taxation on which the taxes are levied and in arrears on the first day of July of each year and on the first day of October of each year beginning with tax year 1994 and each tax year thereafter. The notice of sale and the delinquent tax list shall be advertised according to regulations prescribed by the Council of the District of Columbia in not less than 2 general circulation newspapers, published in the District, once every 2 weeks or more frequently. If the taxes due, together with the penalties and costs that may have accrued thereon, shall not be paid prior to the day fixed for sale, the property will be sold, under the direction of the Mayor of the District of Columbia, at public auction at the office of the said Collector of Taxes, commencing at least 3 weeks after the first publication of said notice and continuing on each following day, Saturdays, Sundays and legal holidays excepted, until all said delinquent property is sold; a description sufficient to identify the property shall be considered a proper description.
+
+(b)
+
+  (1) Notwithstanding the provisions of subsection (a) of this section, only real property taxes delinquent as of October 1, 1993, that remain unpaid at the time of sale, shall be sold at the January 1995 real property tax sale.
+
+  (2) Real property taxes delinquent as of October 1, 1994, that remain unpaid at the time of sale shall be sold at the real property tax sale to be held on the third Tuesday in July 1995.
+
+  (3) Beginning calendar year 1996 and each year thereafter, the annual real property tax sale shall be held on the third Tuesday in July.
+
+## § 47-1302 Delinquent taxes — Notice to record owner; contents.
+
+(a) Annually and subsequent to July 1st, the Assessor of the District of Columbia shall mail to the record owner of each lot or parcel of land upon which a real property tax has been levied by the District of Columbia as of July 1st of the same year, a notice of the amount of the real property tax, and of the manner in which the amount of the real property tax is payable according to law. The notice shall state whether there were any delinquent real property taxes unpaid on July 1st of the year in which the notice is sent; provided, that if the address of the owner is unknown, the notice shall be mailed to the owner’s agent, if known; and if there is more than 1 record owner of any lot or parcel, notice mailed to 1 of the owners shall be deemed in compliance with this section; provided further, that nothing in this section shall affect in any way the provisions of § 47-1203; provided further, that failure of the property owner or the property owner’s agent to receive the notice shall not relieve the property owner of payment of any penalty or interest as required by law for the delinquent payment of real property taxes; provided further, that the term “record owner” shall include 1 or more persons whose leasehold interest or interests in a leasehold condominium, as that term is defined in § 42-1901.02(18), extends for the entire balance of the unexpired term or terms.
+
+(b) Notwithstanding the provisions in subsection (a) of this section, beginning October 1, 1993, and for each tax year thereafter, annually and subsequent to October 1st, the Assessor of the District of Columbia shall mail to the record owner of each lot or parcel of land upon which a real property tax has been levied by the District of Columbia as of October 1st of the same year, a notice of the amount of such real property tax, and of the manner in which the amount of such real property tax is payable according to law. The notice shall state whether there were any delinquent real property taxes unpaid on October 1st of the year in which the notice is sent; provided, that if the address of the owner is unknown, the notice shall be mailed to the owner’s agent, if known; and if there is more than 1 record owner of any lot or parcel, notice mailed to 1 of the owners shall be deemed compliance with this section; provided further, that nothing in this section shall affect in any way the provisions of § 47-1203; provided further, that failure of the property owner or the property owner’s agent to receive the notice shall not relieve the property owner of payment of any penalty or interest as required by law for the delinquent payment of real property taxes; provided further, that the term “record owner” shall include 1 or more persons whose leasehold interest or interests in a leasehold condominium, as that term is defined in § 42-1901.02(18), extends for the entire balance of the unexpired term or terms.
+
+## § 47-1303 Delinquent taxes — Sale of property.
+
+(a) Upon the day specified in § 47-1301, the Mayor of the District of Columbia shall proceed to sell or cause to be sold any and all property upon which such taxes remain unpaid, and continue to sell the same every day, except Saturdays, Sundays, and legal holidays, until all the real property as aforesaid in § 47-1301 shall have been brought to auction and sold. In case no other person bids the amount due, together with penalties and costs, on any lot, the said Collector of Taxes shall bid the amount due, together with penalties and costs, on the same and purchase it for the District.
+
+(b) Notwithstanding subsection (a) of this section, the Mayor may bid on any real property sold pursuant to § 34-2109, § 34-2110 or § 34-2407.02, that the Mayor deems suitable for inclusion in housing and community development programs such as the Homestead Preservation Program, the Tenant Assistance Program, urban renewal, or any other nonprofit community development program for low and moderate income people as authorized by law. A bid shall not exceed the estimated market value of the property or the total liability to the District government, whichever is less. Title acquired by the District government pursuant to this subsection shall be deemed to be prima facie evidence of clear title in fee simple.
+
+## § 47-1303.01 Definitions for §§ 47-1303.02 and 47-1303.03.
+
+For the purpose of §§ 47-1303.02 and 47-1303.03, the term:
+
+(1) “Adjoining property” means real property that has, in whole or in part, a common boundary with the bid off property.
+
+(2) “Bid off property” means real property that has been bid off in the name of the District at public auction to enforce the District’s lien for unpaid taxes or assessments pursuant to § 47-1303 and for which the statutory redemption period has expired.
+
+## § 47-1303.02 Private sale of unimproved residential real property bid off in the name of the District.
+
+(a) Notwithstanding any other provision of law, the Mayor may sell at private sale real property that has been bid off in the name of the District at public tax sale for 2 consecutive years and that has not been redeemed by the owner within the redemption period provided by law.
+
+(b) Before accepting offers on the bid off property for private sale, the Mayor shall:
+
+  (1) Send a final notice to the owner of the bid off property stating that the bid off property will be offered for private sale unless the bid off property is redeemed within 30 days after the date of the final notice by paying all taxes and assessments, including penalties, interest, costs, and charges against the bid off property; and
+
+  (2) Notify all recorded lienholders that the bid off property shall be offered for private sale unless the bid off property is redeemed by the owner of the bid off property within the 30-day period specified in paragraph (1) of this subsection.
+
+(c) Owners of adjoining property shall have the first opportunity to purchase bid off property at private sale. The Mayor shall notify the owners of adjoining property that:
+
+  (1) They may make offers to the Mayor to purchase the bid off property within a period of time set by the Mayor. The minimum offer acceptable shall be an amount equal to all current year’s taxes and assessments, including penalties and interest, and costs charged against the property; and
+
+  (2) If they purchase the bid off property, they shall agree to the combining of the bid off property and the purchaser’s adjoining property into a single tax lot that shall be reflected in the real property tax records of the District.
+
+(d) If only 1 adjoining property owner offers to purchase the bid off property and meets the requirements of subsection (c) of this section, the Mayor shall accept the offer.
+
+(e) If more than 1 adjoining property owner offers to purchase the bid off property and meets the requirements of subsection (c) of this section, the Mayor shall accept the highest offer.
+
+(f) If no acceptable offer is made by an adjoining property owner within the time period determined by the Mayor, the Mayor shall sell the bid off property to any interested purchaser in accordance with procedures established by the Mayor. The minimum sale price acceptable shall be an amount equal to all current year’s taxes and assessments, including penalties and interest, and costs charged against the property. Unsold bid off property shall not be returned to the public tax sale, but shall be retained by the Mayor until sold at private sale.
+
+(g) An offer to purchase bid off property at private sale shall be made in writing on a form and under such conditions as the Mayor shall by regulation prescribe.
+
+## § 47-1303.03 Tax deed.
+
+(a) The Mayor shall issue a deed for the bid off property sold pursuant to § 47-1303.02 to the person whose offer the Mayor accepts.
+
+(b) The deed shall be prima facie evidence of a good and perfect title in fee simple to the bid off property.
+
+## § 47-1303.04 Real property tax assignment; sale and transfers.
+
+(a) The District may assign or sell and transfer, for consideration, to a third party, tax liens bid off in the name of the District pursuant to § 47-1301 or tax liens that remain unsatisfied for six months or more. The tax liens may be assigned or sold and transferred in any manner the Mayor deems appropriate, including, but not limited to, individually, in bulk, or to a person who issues debt secured by the tax liens. Such transactions shall not be subject to the provisions of Chapter 3A of Title 2 [§ 2-351.01 et seq.]. The District may make the assignment or conduct a sale and transfer of its tax liens either by public auction, sealed bid, or pursuant to a negotiated contract.
+
+(b) The District’s tax liens may be purchased by any person, including, but not limited to, a trust created and established solely for the purpose of purchasing tax liens from the District, and which issues debt securities secured by the liens. The Mayor is authorized to accept as payment for the assignment or sale and transfer of the tax liens cash, notes, or any combination thereof, or such other consideration as the Mayor deems appropriate. Any bonds, notes, or other obligations issued by any purchaser, assignee, or transferee of the tax liens shall not constitute obligations of the District and shall be without recourse to the District.
+
+(c) Notwithstanding any other provision of law, whenever the Mayor determines that it is in the District’s best interest, the District may assign or sell and transfer its tax liens to any person, except the delinquent owner of the property subject to the tax lien, or a person related to the owner, in an amount less than the total amount of unpaid taxes, penalties and accrued interest. The execution of a purchase agreement or other agreement by the Mayor shall be conclusive evidence of the adequacy of consideration for the assignment or sale and transfer of the tax liens.
+
+(d) The assignment or sale and transfer of any tax liens and the right to receive amounts in respect thereof as provided by law shall be evidenced by a notarized certificate of the Director of the Department of Finance and Revenue or his or her duly authorized representative, which shall recite the full amount of such lien, including penalties, interest, and costs accrued as of the date of the assignment or sale and transfer of such tax lien, and naming the purchaser of the lien, the record owner, and the square, lot, and street address of the related real property. The certificate of the assignment or sale and transfer shall be recorded in the Office of the Recorder of Deeds.
+
+(e) The transferee of a tax lien and any assignee or successor in interest of such transferee shall have and possess the same rights, powers, lien status, and priority of payment at law or in equity as the District would have possessed if the lien had not been assigned or sold and transferred. The transferee or assignee shall have the same rights to enforce all such tax liens as the District, including the issuance of a deed in fee simple absolute by the Superior Court of the District of Columbia.
+
+(f)
+
+  (1) Notice by registered or certified mail must be sent to the record owner and all other lienholders of record by the District at least 30 days in advance of expiration of the redemption period.
+
+  (2) Suits to contest the validity of the deed issued pursuant to this section may not be instituted and are forever barred if not filed within 90 days of recordation of the deed in the Office of the Recorder of Deeds.
+
+  (3) Both the public notice pursuant to § 47-1301 and the notice of the expiration of the redemption period shall include a statement that suits to contest the validity of the deed must be filed within 90 days of recordation of such deed in the Office of the Recorder of Deeds.
+
+  (4) Upon the expiration of the 90-day period from the date of recordation of the deed, the validity of the deed, any other agreements relating thereto, and all proceedings in connection therewith shall be conclusively presumed to have been legally taken and no court shall have the authority to inquire into such matters.
+
+(g) Payments received for delinquent taxes shall be applied first to the penalties, accrued interest, and real property tax in that order related to the longest standing delinquency, and then to the penalties, accrued interest, and real property tax in that order due on the next longest standing delinquency, and subsequent delinquencies.
+
+(h)
+
+  (1) In an action to foreclose on a tax certificate or certificates, the court may award counsel fees in any in rem or in personam proceeding except for special cause shown by affidavit. If the plaintiff is other than the District, no counsel fees shall be allowed unless, prior to the filing of the complaint, the plaintiff shall have given not more than 120 nor less than 30 days written notice to the interested owners or mortgagees whose interests appear of record, by registered or certified mail with postage prepaid thereon addressed to their last known addresses, of intention to file such complaint. The notice shall also contain the amount due on the tax lien as of the day of the notice. After the complaint has been filed, all redemptions shall be subject to the fixing of fees and costs.
+
+  (2) In an action for the foreclosure on a tax certificate, the court or the clerk may, as a matter of discretion, tax as a part of the taxable costs all legal fees and reasonable charges necessarily paid or incurred in procuring searches relative to the title of the subject premises. In tax foreclosure actions brought to foreclose tax sale certificates on more than one parcel, the fees prescribed shall apply to each separate parcel. The court or the clerk may also authorize inclusion of all legal fees and charges necessarily incurred for searches required for unpaid taxes or municipal liens and for searches required to enable the officer making public sale to insert in the notices, advertisements, and conditions of sale, a description of the estate or interest to be sold and the defects in title and liens or encumbrances thereon, as authorized by law.
+
+  (3) In an action for the foreclosure on a tax certificate, notwithstanding §§ 47-1312 through 47-1315 or any other law, the court may order the prevailing plaintiff to sell the property at private sale for the fair market value of the property to satisfy the amount of the plaintiff’s lien, fees, and costs, as provided for in this section, including all fees and charges necessarily incurred to sell the property at private sale. Any surplus resulting from the sale shall be paid as provided in § 47-1315.
+
+(i)
+
+  (1) The assignee, purchaser or transferee of a tax lien may assign or sell and transfer the liens to any person, except to the delinquent owner of the property subject to the lien, or a person related to the owner. The transferee thereof may subsequently transfer and assign the tax lien to any other person, except to the delinquent owner of the property subject to the tax lien, or a person related to the owner.
+
+  (2) Any transfer made pursuant to paragraph (1) of this subsection shall be evidenced by a notarized document executed by the transferor. Such document shall cross-reference the original notarized certificate of assignment or sale and transfer issued by the Department of Finance and Revenue and shall recite the information appearing on such original certificate.
+
+  (3) Evidence of any subsequent transfer and assignment shall be recorded in the Office of the Recorder of Deeds.
+
+(j) The assignee, purchaser, or transferee of a tax lien, any successor thereof, shall be subject to applicable tenant protection provisions of § 42-3401.01 et seq. and § 42-3501.01 et seq. or any other applicable District law.
+
+(k) The Mayor may issue rules to implement the provisions of this section.
+
+(l) The powers granted under this section shall be exercised from time to time by that official delegated authority pursuant to § 1-204.24a.
+
+(m) For a period of not more than 6 months following the completion of the transaction, the District shall have the right to substitute a lien of equal value for similar property, where the district has determined that a particular property should be excluded from the tax lien portfolio.
+
+## § 47-1304 Real property tax assignment; sale and transfers — Deposit required; certificate of sale; tax deed; redemption.
+
+(a) The Collector of Taxes shall require from every purchaser of property sold as aforesaid a deposit sufficient, in his judgment, to guarantee a full and final settlement for such purchase. Every purchaser other than the District of Columbia at any sale of property as aforesaid shall pay the full amount of his bid, including surplus, if any, to the Collector of Taxes within 5 business days after the last day of sale, and in case such payment is not made within the time specified the deposit of the person so failing to make payment shall be forfeited to the District of Columbia, and said Collector of Taxes shall then issue the certificate of sale for such property to the next highest bidder, and if payment of the amount of the bid of said next highest bidder be not made within 2 business days thereafter, the Mayor of the District of Columbia shall set aside both sales for which the bids were made; and the said Collector of Taxes shall thereupon be held to have bid the amount due on the said lot and to have purchased it for the District. Immediately after the close of the sale, upon payment of the purchase money, the said Collector of Taxes shall issue to the purchaser a certificate of sale, and if the property shall not be redeemed by the owner or owners thereof within 6 months from the last day of sale, by payment to the Collector of Taxes of said District, for the use of the legal holder of the certificate, the amount for which it was sold at such sale, exclusive of surplus, and with interest on the amount at the rate of 1.5% for each month (or part thereof) after the date of the certificate of sale, a deed shall be given by the Mayor, after notice satisfying the requirements of due process, to the purchaser at such tax sale, his heirs or devisees, or to the assignee of such certificates, which deed shall be admitted and held to be prima facie evidence of a good and perfect title in fee simple to any property bought at said sale herein authorized; provided, that no deed shall be issued unless application therefor be made within one year from the last day of sale, and if no deed be given as yet by the Mayor then the owner of property sold, or any other person having an interest therein at the time of redemption, may redeem the property by paying to the Collector of Taxes for the legal holder of the certificate the amount for which it was sold at such sale, exclusive of surplus, plus interest thereon at the rate hereinbefore prescribed; that when the said property is redeemed as aforesaid, the Collector of Taxes shall, within 5 business days thereafter notify the owner of record of such tax sale certificate at his last-known address, by registered mail or by certified mail, of the redemption of such certificate; that within one year from the last day of the sale, the owner thereof may apply for, and, upon the surrender of the certificate, shall receive from the District of Columbia the payment made as hereinbefore prescribed; that upon the failure of the owner of such tax sale certificate to apply within the period of one year, as hereinbefore prescribed, or, in the case where a property is not redeemed, to pay all taxes and assessments, within 30 days from the date the Mayor sends a letter for payment to the owner of the tax sale certificate or within any extension beyond the 30 days as granted at the discretion of the Mayor, required to be paid before a deed shall be issued, money otherwise owing to the owner of the tax sale certificate or paid by the owner of the tax sale certificate shall be forfeited to the District of Columbia, and be deposited by the Collector of Taxes in the Treasury of the United States to the credit of the general revenues of the District of Columbia; provided, that no deed shall be issued until all taxes and assessments appearing upon the tax books against the property are paid, with penalties, interests, and costs, including taxes for the years for which the District purchased the property at tax sale; provided, that no property advertised as aforesaid shall be sold upon any bid not sufficient to meet the amount of tax, penalty, and costs; but in case the highest bid on any property is not sufficient to meet the taxes, penalties, and costs thereon said property shall thereupon be bid off by the said Collector of Taxes, in the name of the District of Columbia; but the property so bid off shall not be exempted from assessment and taxation, but shall be assessed and taxed as other property; and if within 6 months thereafter such property is not redeemed by the owner or owners thereof, or their legal representatives, by the payment of the taxes, penalties and costs due at the time of the sale and that may have accrued after that date, and 1 1/2% thereon for each month or part thereof, or if any property 6 months after having been so bid off at any sale in the name of said District under §§ 47-1301 to 47-1310 or any other law in force is not or has not been so redeemed as aforesaid (unless it shall be shown that the sale for taxes was irregular and void), then the Mayor of the District, or his successors, shall in the name of and on behalf of the District of Columbia, sell the property at public or private sale for the amount of the oldest lien owing to the District and issue to a purchaser of the property, after notice satisfying the requirements of due process and the property not redeemed within 30 days therefrom, a deed, which shall have the same force and effect as the deed provided in this section for property sold at the regular annual sale; provided, that unless the purchaser of the property shall pay all other taxes and assessments, within 30 days from the date that the Mayor sends a letter for payment to the purchaser or within any extension beyond the 30 days as granted at the discretion of the Mayor, required to be paid before a deed shall be issued, money paid by the purchaser shall be forfeited to the District of Columbia; that no deed shall be issued until all assessments, taxes, costs, and charges due the District, of whatsoever nature, shall have been paid in full; and provided also, that minors or other persons under legal disability be allowed 1 year after attaining full age or after the removal of such legal disability to redeem the property so sold, or bid off by the Collector of Taxes in the name of the District of Columbia as aforesaid, from the purchaser or purchasers, his, her, or their assigns, or from the District of Columbia, on payment of the amount of purchase money so paid therefor, with 8% per annum interest thereon as aforesaid, together with all taxes and assessments that have been paid thereon by the purchaser or his assigns between the day of sale and the period of redemption with 8% per annum interest on the amount of such taxes and assessments. When such property is redeemed from a purchaser other than the District of Columbia, and when such property shall be redeemed from the District of Columbia, it shall, except as to the period of redemption, be upon the terms and conditions hereinabove provided for in the case of redemption by persons not under legal disability; provided, however, that failure on the part of the District, from any cause whatsoever, to enforce the liens acquired aforesaid shall not release the property from any tax whatsoever that may be due the District; provided further, that at any time after any property shall have been bid off as aforesaid by the Collector of Taxes, and before the expiration of the time allowed for the redemption thereof, the Collector of Taxes of said District, may issue to any person or persons, upon the payment of a sum not less than the aggregate amount of the taxes, penalties, and costs due at the time the property was bid off by the Collector and that may have accrued after that date, a certificate of sale, and if the property shall not be redeemed by the owner or owners thereof within 6 months from the date of such certificate, by payment to the Collector of Taxes of said District, for the use of the legal holder of the certificate, the amount exclusive of surplus paid by the person or persons to whom such certificate was issued and 1 1/2% thereon for each month or part thereof, a deed shall be given by the Mayor of the District of Columbia, or his successors in office, to the legal holder of such certificate, which deed shall have the same force and effect as the deed hereinbefore provided for in this section for property sold at the regular annual sale; and that the foregoing provisions in this section in reference to the sale at public or private sale of property in the District of Columbia advertised for sale for taxes and bid off by the Collector of Taxes be, and the same are also hereby, made applicable to all property in the District of Columbia subject to taxation where taxes levied and in arrears on July 1, 1897, or at any time prior thereto, have not been paid, and which at any sale held previous to said date were bid off in the name of the District of Columbia; and when for any reason any tax sale of real property in the District of Columbia may be set aside or canceled, such property may be readvertised and sold at the next ensuing annual sale.
+
+(b) The time period for redemption of properties brought to tax sale under § 47-1205(b), shall be 6 months.
+
+(c) The time period for redemption of properties brought to tax sale under § 8-807(f) shall be 6 months.
+
+(d) The time period for redemption of property brought to tax sale under § 34-2109, § 34-2110, or § 34-2407.02, shall be 180 days.
+
+(e) Notwithstanding any other provision of law, no deed shall be issued for any property sold at the tax sale conducted in July 1995 and any tax sale thereafter, unless an application by the purchaser for the deed is made within 1 year from the last day of the tax sale.
+
+(f) If no application for the deed is made within the 1-year period, the property will be sold at the next ensuing tax sale.
+
+(g) Upon the failure of the purchaser to apply for the deed within 1 year from the last day of the tax sale, any money paid by the tax sale purchaser in exchange for a tax sale certificate shall be forfeited to the District of Columbia.
+
+(h)
+
+  (1) If a certificate of sale is issued for a property sold and the period of the right of redemption expires, the costs for ascertaining and locating a party with a legally protected interest in the property when the identity and location of the party are reasonably ascertainable, the costs for preparing, sending, or otherwise providing legally required notices to the party, and other incidental or consequential costs incurred or accrued as a result of unpaid taxes, shall be paid to the District of Columbia Treasurer, in addition to any sums owing under subsection (a) of this section, to redeem the property; provided, that:
+
+    (A) The Mayor shall, by regulation, fix the amount of all costs to be paid as the Mayor shall determine is reasonable to reimburse the District;
+
+    (B) The Mayor may, in his or her discretion, contract with any person or authorize the agent of the legal holder of the certificate to perform the services for which the costs shall be paid;
+
+    (C) Payment of costs shall be made for the use of the person who performed the services or the legal holder of the certificate, and (i) the person or legal holder of the certificate shall receive from the District of Columbia payment of costs as collected by the District of Columbia, or (ii) the Mayor may order that payment of costs be made directly to the person or legal holder of the certificate in accordance with procedures that the Mayor shall prescribe, by regulation.
+
+  (2) If the property is not redeemed and the District is liable for the costs incurred, the legal holder of the certificate shall pay the costs incurred and no deed shall be given until such costs are paid.
+
+  (3) The Mayor may waive, in whole or in part, costs in this subsection when it would be equitable or in the public interest; provided, that if the Mayor waives the costs, the District of Columbia shall reimburse the person who performed the services or the legal holder of the certificate for costs otherwise payable under this subsection.
+
+## § 47-1305 Real property tax assignment; sale and transfers — Applicability of changed interest rates.
+
+Repealed.
+
+## § 47-1306 Real property tax assignment; sale and transfers — Right of redemption.
+
+(a) The owner of any property sold as aforesaid, or any other person having an interest therein at the time of redemption, may redeem the same from such sale at any time within 6 months after the last day of sale by paying to the Collector of Taxes, for the use of the purchaser, his heirs and assigns, the sum mentioned in the certificate of sale therefor, exclusive of surplus with interest thereon at the rate of 18% per annum after the date of such certificate of sale.
+
+(b) The time period for redemption of properties brought to tax sale under § 47-1205(b), shall be 6 months.
+
+(c) The time period for redemption of properties brought to tax sale under § 8-807(f), shall be 6 months.
+
+(d) The time period for redemption of property brought to tax sale under § 34-2109, § 34-2110, or § 34-2407.02, shall be 180 days.
+
+## § 47-1307 Real property tax assignment; sale and transfers — Report to be filed with Recorder of Deeds; disposition of surplus; redemption.
+
+(a) The Collector of Taxes shall, within 20 days, exclusive of Saturdays, Sundays and legal holidays, after the last day of the sale hereinbefore provided for as aforesaid, file with the Recorder of Deeds a written report, in which he shall give a statement of the property sold, other than that sold to the District of Columbia, to whom it was assessed, the taxes due, to whom sold, the amount paid, the date of sale, the cost thereof, and the surplus, if any. Any surplus remaining after the collection of taxes, penalties, and costs on any real estate shall be collected as hereinbefore provided for, and shall be deposited by the Collector of Taxes to the credit of the Surplus Fund, to be paid to the owner or owners, or their legal representatives, in the same manner as other payments made by the District; provided, that if any property sold for taxes, as herein provided, is redeemed from such sale within 6 months from last day of sale, any surplus paid at time of sale shall be paid by the District of Columbia to the legal holder of certificate of sale.
+
+(b) The time period for redemption of properties brought to tax sale under § 47-1205(b), shall be 6 months.
+
+(c) The time period for redemption of properties brought to tax sale under § 8-807(f), shall be 6 months.
+
+(d) The time period for redemption of property brought to tax sale under § 34-2109, § 34-2110, or § 34-2407.02, shall be 180 days.
+
+## § 47-1308 Real property tax assignment; sale and transfers — Invalid sales.
+
+The Mayor of the District of Columbia shall not convey any property sold for taxes if he shall discover, before the conveyance, that the sale was for any cause invalid and ineffectual to give title to the property sold; but he shall cancel the sale and cause the purchase money, together with interest at the rate of 6% per annum, and the surplus, if any, to be refunded to the purchaser, his representatives or assigns; provided, that if any conveyance made by the Mayor, of property sold for taxes, shall at any time be set aside by decree of any court as invalid, the party in whose favor the decree is rendered shall pay to the party holding such conveyance, his heirs or assigns, the amount paid for such taxes and conveyances, together with interest at the rate of 6% per annum.
+
+## § 47-1309 Real property tax assignment; sale and transfers — Advertising expenses.
+
+The expenses of advertising the notice of sale and delinquent tax list for real property taxes, water charges, sanitary sewer service charges, and special assessments in arrears together with penalties and costs, shall be reimbursed to the District by a charge to be fixed annually by the Mayor and assessed against each lot or piece of property advertised. The amounts so received shall be deposited to such fund of the District as the Mayor shall from time to time determine.
+
+## § 47-1310 Duties of Assessor — Furnishment of information.
+
+The Assessor of the District of Columbia shall furnish information with respect to taxes, special assessments, and valuations to any person having any interest in the property with respect to which such information is requested.
+
+## § 47-1311 Duties of Assessor — Preparation of list of sold property.
+
+It shall be the duty of the Assessor for the District of Columbia to prepare and keep in his office, for public inspection, a list of all real estate in the District of Columbia heretofore sold, or which may hereafter be sold, for the nonpayment of any general or special tax or assessment levied or assessed upon the same, said list to show the date of sale and for what taxes sold; in whose name assessed at the time of sale; the amount for which the same was sold; when and to whom conveyed if deeded, or, if redeemed from said sale, the date of redemption.
+
+## § 47-1312 Liens for taxes or assessments — Petition to enforce; redemption.
+
+(a) Whenever any real estate in the District of Columbia has been, or shall hereafter be, offered for sale for nonpayment of taxes or assessments of any kind whatsoever, and shall have been bid off in the name of the District of Columbia, and more than 6 months shall have elapsed since such property was bid off as aforesaid and the same has not been redeemed as provided by law, the Mayor of said District may, in the name of the District aforesaid, petition the Superior Court of the District of Columbia to enforce the lien of said District for taxes or other assessments on the aforesaid property by decreeing a sale thereof; and up to the time of the sale hereinafter provided for such property may be redeemed by the owner or other person having an interest therein by the payment of all taxes or assessments due the District of Columbia upon said property and all legal penalties and costs thereon, together with such other expenses as may have been incurred by said District prior to, and as a result of, the filing of the action herein provided for.
+
+(a-1) The lien created by nonpayment of real property taxes is an automatic lien which is perfected whenever full payment including penalty and interest is not made on the due date and shall be a prior and preferred claim over all other liens.
+
+(b) The time period for redemption of properties brought to tax sale under § 47-1205(b), shall be 6 months.
+
+(c) The time period for redemption of properties brought to tax sale under § 8-807(f), shall be 6 months.
+
+(d) The time period for redemption of property brought to tax sale under § 34-2109, § 34-2110, or § 34-2407.02, shall be 180 days.
+
+## § 47-1313 Liens for taxes or assessments — Notice to record owner; proper parties defendant; court order; validity of judicial service and sale.
+
+Before any such action shall be instituted, the Mayor shall cause notice to be given in the name appearing upon the records of the Assessor as the owner of such property, by registered mail or by certified mail directed to the last-known address of such person, and by publication once a week for 3 successive weeks in some daily newspaper published and circulated generally in the District of Columbia, against said person and “all other persons having or claiming to have any right, title, or interest in or to the real estate proposed to be proceeded against, their heirs, devisees, executors, administrators, and assigns,” by such designation, to appear before him on a day certain, which day shall be at least 10 days after the last publication of said notice, and show cause, if any they have, why the said real estate should not be proceeded against. For the purpose of the proceedings herein provided for, the person appearing by the Assessor’s records, at the time of the first publication of notice, as the owner of such property, and any other persons who may appear in response to the publication aforesaid and claim to have an interest in such property, shall be deemed proper parties defendant in any such proceedings. Upon the filing of the petition aforesaid, the Court shall enter an order directed to the person or persons named as defendants therein and “to all other persons having or claiming to have any right, title, or interest in the real estate proposed to be sold, their heirs, devisees, executors, administrators, and assigns,” by such designation, directing them to appear on a day certain, which day shall be not less than 30 days after the date of the last publication of said order, and show cause, if any they have, why said real estate should not be proceeded against and sold. The said order shall be published once a week for 3 successive weeks in some daily newspaper published and circulated generally in the District of Columbia, and such publication shall be considered as sufficient service upon such person or persons as cannot be found by the Marshal within the District of Columbia or who are nonresident or unknown, their heirs, devisees, executors, administrators, and assigns; and the proceedings or sale of such real estate shall not be rendered invalid if the true owner or owners or any other person or persons having any right, title, or interest in said real estate shall not be included as a party to the suit, if it shall appear that the publication herein provided for shall have been duly made.
+
+## § 47-1314 Liens for taxes or assessments — Sale of property.
+
+Upon proof in said suit of the failure of the owner of any such property to redeem the same as provided by law, the Court shall, without unreasonable delay, decree a sale of the property to satisfy the lien of the District of Columbia for taxes, assessments, penalties, interest, and costs, and any other costs or expenses that have been incurred by said District prior to or after the institution of suit and in connection therewith, which said costs shall include Court costs and reasonable attorney fees. All such sales shall be conducted by the Collector of Taxes or his Deputy, by public auction either in the office of said Collector or in front of the premises to be sold, as the Court may determine, after advertisement for 10 consecutive days in some daily newspaper published and circulated generally in the District of Columbia; provided, that if it shall appear that there were any substantial defects in any tax sale no part of the penalties and charges incidental to such sales shall be collectible; but nothing herein contained shall in any wise affect any cost incurred by the District of Columbia in the institution and prosecution of the suit.
+
+## § 47-1315 Liens for taxes or assessments — Confirmation of sale; amount payable; disposition of surplus; delivery of deed.
+
+Every such sale shall be reported to and confirmed by said equity Court, and no sale shall be made for an amount less than such aggregate taxes, interest, and costs incurred in the institution of suit, including advertising and sale, unless by express order of the Court. Any surplus remaining from sales made under §§ 47-1312 to 47-1315 shall be paid by the Collector of Taxes into the registry of the Court, to abide its further order for payment to the person or persons entitled thereto; and any such moneys remaining unclaimed for a period of 5 years after confirmation of any such sale shall be paid into the Treasury of the United States and credited to the revenues of the District of Columbia. Upon confirmation of such sale by order of Court and payment of the purchase price, and upon full compliance with all of the terms of sale, the Clerk of the Court shall execute and deliver to the purchaser a deed to the property so sold, which deed shall convey to said purchaser all of the right, title, and estate of all persons whether named in such suit or not.
+
+## § 47-1316 Errors in computation not to affect sales.
+
+No sale of any real property for taxes shall be impaired or made void by reason of any error of the proper officers in making a computation of the amount of taxes due, the expenses attendant on the advertisement and sale, or of the purchase money and the interest thereon, notwithstanding the sum erroneously computed may have been paid by the purchaser, his heirs or assigns; but all such sales and the deeds which may be granted on the certificates then issued shall be valid and binding as if no such error had been made.
+
+## § 47-1317 Refunds — Taxes erroneously paid.
+
+The Mayor of the District of Columbia is hereby authorized and instructed to cause all taxes erroneously paid in the District of Columbia to be refunded by the proper accounting and disbursing officers of said District, upon the certificate of the Collector of such erroneous payment, which certificate shall state the nature of the error, the name of the person or persons by whom such excessive payment was made, and such other particulars as may be necessary to satisfy the accounting officers that such claim for reimbursement is just and equitable; and the said accounting and disbursing officers shall pay all moneys so refunded out of, and charge the same to, the fund which was credited with the erroneous payment. “Taxes” as discussed herein do not include the “special franchise tax” as provided for in § 34-912.
+
+## § 47-1318 Refunds — Money deposited for license.
+
+Whenever any person shall deposit money with the Collector for the purpose of procuring a license, and said license shall have been subsequently refused by legal authority, it shall be the duty of the Collector to refund the money so deposited, deducting therefrom an amount justly proportionate to the time during which such license shall have been used by the applicant therefor, or his representatives, and charge the amount so refunded to the fund which was credited with the original deposit.
+
+## § 47-1319 Disposition of redemption moneys.
+
+All moneys paid or deposited according to law, for the redemption of property sold for taxes, shall be paid by the accounting and disbursing officers of the District to the person or persons entitled to receive it, on the presentation of the certificate of the Collector.
+
+## § 47-1320 Delinquent taxpayers — bidding at tax sales prohibited.
+
+(a) Except as provided in subsection (b) of this section, an owner of real property with delinquent real property taxes shall not bid on, or purchase, any other real property sold at tax sale in accordance with § 47-1303 or § 47-1314.
+
+(b) An owner of real property with delinquent real property taxes that is being sold pursuant to § 47-1303 or § 47-1314 may bid on, or purchase, the real property if the owner pays all delinquent taxes, applicable penalties, and costs assessed against the real property.
+
+(c) The Mayor is authorized to develop procedures and promulgate rules and regulations as may be necessary to carry out the provisions of this section.
+
+## § 47-1321 Regulations.
+
+The Mayor may promulgate regulations to implement the provisions of this chapter and for the proper administration of all real property tax sales. The Mayor may also amend or repeal existing regulations relating to real property tax sales.
