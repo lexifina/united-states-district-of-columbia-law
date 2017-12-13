@@ -1,0 +1,539 @@
+# D.C. Code Title 10, Chapter 11 — Rental and Utilization of Public Space.
+
+## § 10-1101.01 Definitions.
+
+As used in this subchapter, unless the context requires otherwise:
+
+(1) “Mayor” means the Mayor of the District or his designated agent.
+
+(1A) “Assessed value” means the estimated market value of the real property attributable to the land for purposes of real property taxation as of January 1 preceding the rent year.
+
+(1B) “Chief Financial Officer” means the Chief Financial Officer of the District of Columbia.
+
+(1C) “Condominium unit owners’ association” shall have the same meaning as the unit owner’s association described in § 42-1903.01 or a master association as defined in § 42-1901.02(19A), as the context may require.
+
+(1D) “Declarant” shall have the same meaning as provided in § 42-1901.02(11).
+
+(2) “District” means the District of Columbia.
+
+(3) “Owner” means:
+
+  (A) Any person, or any one of a number of persons, in whom is vested all or any part of the beneficial ownership, dominion, or title of property;
+
+  (B) The committee, conservator, or legal guardian of an owner who is non compos mentis, a minor child, or otherwise under a disability; or
+
+  (C) A trustee elected or appointed, or required by law, to execute a trust, other than a trustee under a deed of trust to secure the repayment of a loan.
+
+(4) “Parking” means that area of public space which lies between the property line and the edge of the actual or planned sidewalk which is nearer to such property line, as such property line and sidewalk are shown on the records of the District.
+
+(5) “Property line” means the line of demarcation between privately owned property fronting or abutting a street and the publicly owned property in the line of such street.
+
+(6) “Public space” means all the publicly owned property between the property lines on a street, as such property lines are shown on the records of the District, and includes any roadway, tree space, sidewalk, or parking between such property lines.
+
+(6A) “Responsible condominium unit owners’ association” means a condominium unit owners’ association if vault rent was an obligation of the condominium as a whole before there was a unit owner other than the declarant, or the condominium unit owners’ association or its predecessor entered into an agreement with the Mayor relating to the occupation of vault space.
+
+(7) “Street” means a public highway as shown on the records of the District, whether designated as a street, alley, avenue, freeway, road, drive, lane, place, boulevard, parkway, circle, or by some other term.
+
+(8) “Vault” means a structure or an enclosure of space beneath the surface of the public space, including but not limited to tanks for petroleum products, except that the term “vault” shall not include public utility structures, pipelines, or tunnels constructed under the authority of subsection (d) of § 1-301.01, or structures or facilities of the District of Columbia or any structure or facility included in any lease agreement entered into by the Mayor. If such structure or enclosure of space be divided approximately horizontally into 2 or more levels, the term “vault” as used in this subchapter shall be considered as applying to 1 such level only, and each such level shall be considered a separate vault within the meaning of this subchapter.
+
+(9) “Vault rent year” means the period beginning July 1st each year and ending June 30th of each succeeding year.
+
+## § 10-1101.02 Assessment of rent from United States, District or foreign governments not authorized.
+
+Nothing contained in this subchapter shall be construed as requiring the Mayor to assess and collect rent from the government of the District of Columbia for the use, in accordance with the provisions of part B of this subchapter, of public space abutting property owned by any such government or governmental entity, nor shall any such government or governmental entity be subject to the payment of any rent required by this subchapter.
+
+## § 10-1101.03 Minor uses without rental payments authorized.
+
+Notwithstanding any other provisions of this subchapter, the Mayor is authorized, in his judgment and pursuant to regulations adopted and promulgated by the Council of the District of Columbia, to permit the occupancy of public space for minor uses without requiring rental payments when the fixing and collection of rental charges would not be feasible.
+
+## § 10-1102.01 Regulations authorized; conditions.
+
+The Council of the District of Columbia is authorized to provide by regulation for the rental of portions of public space on or above the surface of the pavement or the ground, as the case may be, and not actually required for the use of the general public, for such period of time as the said space may not be so required or for any lesser period; provided, that nothing herein contained shall be construed as requiring the Council to require the payment of rent as a condition to the use of public space: (1) in accordance with the provisions of regulations promulgated under the authority of § 6-404; (2) by a public utility company for the installation and maintenance of any of its equipment or facilities, under permit issued by the District; or (3) for the sale of newspapers of general circulation; provided further, that the proposed rental of public space within the area of the District of Columbia subject to the provisions of §§ 6-611.01 and 6-611.02, if the proposed rental of public space entails the erection or alteration of the exterior of a building, shall be submitted to the Commission of Fine Arts in accordance with the provisions of §§ 6-611.01 and 6-611.02. The regulations adopted by the Council of the District of Columbia shall provide that public space rented under the authority of this part shall be rented only to the owner of property fronting and abutting such public space; that any person using such space shall not acquire any right, title, or interest therein; that both the United States and the District of Columbia, and the officers and employees of each of them, shall be held harmless for any loss or damage arising out of the use of such space, or the discontinuance of any such use; that the Mayor may require such space to be vacated upon demand by him and its use discontinued, with or without notice, and with no recourse against either the United States or the District for any loss or damage occasioned by any such requirement; and that if any such use be not discontinued by the time specified by the Mayor, the said Mayor may remove from such space any property left thereon or therein by any person using such space under the authority of this part, at the risk and expense of the owner of the real property abutting such space.
+
+## § 10-1102.01a Street festival one-day public space rental.
+
+(a) To participate in a street festival, the lessee of a building that fronts and abuts the closed street may rent, pursuant to § 10-1102.01, the public space immediately fronting and abutting the building which the lessee occupies. This rental of public space shall be subject to the following conditions:
+
+  (1) No holder of a license issued pursuant to § 25-104, shall rent public space pursuant to this subsection, except the holder of a retailer’s license, Class C or a retailer’s license, Class D as defined in subchapter II of Chapter 1 of Title 25. The provisions of this subsection shall not alter the terms and conditions of these licenses in any other way.
+
+  (2) Only a lessee who occupies the entire street level of the building, or, where there is no street level, a lessee who occupies either the entire floor immediately above street level or the entire floor immediately below street level may rent the sidewalk in accordance with this subsection.
+
+  (3) The rental period pursuant to this section shall begin with the closing of the street in preparation for the street festival and shall end with the reopening of the street, or for 24 hours, whichever is shorter.
+
+  (4) Public space rented pursuant to this subsection shall:
+
+    (A) Not include any area within the street; and
+
+    (B) Be subject to all conditions of § 10-1102.01, except the submission of the proposed rental to the Commission on Fine Arts.
+
+(b) The rent for the use of public space as provided for in subsection (a) of this section shall be $1.00 per square foot for the duration of the rental period, except the rent by the holder of a retailer’s license, Class C or a retailer’s license, Class D as defined in subchapter II of Chapter 1 of Title 25, shall be $2.00 per square foot for the duration of the rental period. Rent shall be paid in advance to the Metropolitan Police Department for the payment of costs associated with the closing of the street for the street festival.
+
+(c) Business associations shall be allowed to obtain permits on behalf of multiple festival permit participants.
+
+(d) For the purposes of this section “street festival” means any event for which a temporary street closing permit has been issued and which meets the following conditions:
+
+  (1) The licensee to whom the street closing permit was issued is a nonprofit organization;
+
+  (2) The street closed is zoned for primarily retail use; and
+
+  (3) The festival uses the street closed primarily to rent to retail vendors.
+
+## § 10-1102.01b Legitimate theater sidewalk café authorization.
+
+(a) The Mayor shall allow the use by a legitimate theater of public space abutting the legitimate theater as a sidewalk café; provided, that the applicant:
+
+  (1) Meets the administrative procedures for a sidewalk café as set forth in Chapter 3 of Title 24 of the District of Columbia Municipal Regulations (24 DCMR § 300 et seq.); and
+
+  (2) Obtains the necessary licenses and license endorsements required by the Alcoholic Beverage Control Board to sell, serve, or permit the consumption of alcoholic beverages in a sidewalk café pursuant to 25-113.01(c).
+
+(b) For the purposes of this section, the term:
+
+  (1) "Legitimate theater" shall have the same meaning as in section 399.1 of Title 24 of the District of Columbia Municipal Regulations (24 DCMR § 399.1).
+
+  (2) "Sidewalk café" shall have the same meaning as in section 399.1 of Title 24 of the District of Columbia Municipal Regulations (24 DCMR § 399.1).
+
+## § 10-1102.02 Payments; refunds.
+
+(a) The Council of the District of Columbia shall by regulation provide for the payment of rent for the use of public space as authorized by this part. The annual rent for such space shall be a fair and equitable amount fixed by the Council from time to time in accordance with regulations adopted by it, generally establishing categories of use and providing that the rent for each category of use shall bear a reasonable relationship to the assessed value of the privately owned land abutting such space, depending on the nature of the category of use and the extent to which the public space may be utilized for such purpose, but in no event shall the annual rent for the public space so utilized be at a rate of less than 4 per centum per annum of the current assessed value of an equivalent area of the privately owned space immediately abutting the public space so utilized; provided, that the annual rent for public space used as an unenclosed sidewalk cafe shall be $5 per square foot and the annual rent for public space used as an enclosed sidewalk cafe shall be $10 per square foot. Unenclosed flower and fruit stands shall be charged the same rate as unenclosed sidewalk cafes, and enclosed flower and fruit stands shall be charged the same rate as enclosed sidewalk cafes. Such rent shall be payable in advance for such periods as may be fixed by the Council. In the event the Mayor requires any person using public space under the authority of this part to vacate all or part of any space for which rent has been paid, the Mayor is authorized to refund so much of such prepaid rent as may be represented by the amount of space so vacated and by the length of time remaining in the period for which rent was paid.
+
+(b) Notwithstanding the requirements of subsection (a) of this section, the District shall not charge a fee to an organization for occupying public space to operate a farmers market; provided, that it participates in the Supplemental Nutritional Assistance Program and the Women, Infants and Children Farmers Market Nutrition Program.
+
+## § 10-1102.02a Fee waiver.
+
+The first $83,000 of annual rent for use of public space, established pursuant to § 10-1102.02, shall be waived for the use of land between Lot 16, Square 3832 and Lot 47, Square 3831.
+
+## § 10-1102.03 Use of property subject to the requirements of § 9-113.04.
+
+The Mayor is authorized, with respect to property subject to the requirements of § 9-113.04 [repealed], to allow the same use to be made of such property as, under the authority of this part, he allows to be made of the public space abutting such property. Any such use of such property shall be subject to the same conditions as are applicable to the use of the abutting public space, with the exception of the payment of rent.
+
+## § 10-1103.01 Permit; conditions; recordation.
+
+The Mayor is authorized to issue a permit for the use of a vault constructed prior to the effective date of this subchapter, or for the construction of a vault after such effective date, only to the owner of the real property abutting the public space in which such vault is or will be located. The issuance of each such permit shall be conditioned on the prior execution by such owner of an agreement acknowledging, for himself, his heirs and assigns: (1) that no right, title, or interest of the public is thereby acquired, waived, or abridged; (2) that the Mayor may inspect such vault during regular business hours; (3) that the Mayor may introduce or authorize the introduction into or through such vault with, right of entry for inspection, maintenance, and repair, of any water pipe, gas pipe, sewer, conduit, other pipe, or other public or public utility underground construction, which the Mayor deems necessary in the public interest to place in or through such vault; (4) that such vault will be changed by the owner, or by the District at the expense of such owner, to conform with any change made in the street, roadway, or sidewalk width or grade; and (5) that rental for such vault will be paid to the District as required by this subchapter. A copy of such agreement shall be recorded in the Office of the Recorder of Deeds by and at the expense of such owner.
+
+## § 10-1103.02 Assessment; collection.
+
+(a)
+
+  (1) The Chief Financial Officer shall assess and collect rent and charges from the owner or owners of abutting property for any vault located in the public space abutting such property, unless such vault has been removed, filled, sealed, or otherwise rendered unusable in a manner satisfactory to the Mayor.
+
+  (2) Bills and notices shall be deemed to be properly served when mailed via first class mail to the abutting property owner’s mailing address of record as maintained by the Chief Assessor of the Office of Tax and Revenue.
+
+(b)
+
+  (1) Notwithstanding § 42-1901.04, or any other provision of law that imposes liability for vault rent that is contrary to this subsection, vault rent shall be assessed against a responsible condominium unit owners’ association.
+
+  (2) The responsible condominium unit owners’ association shall be billed for vault rent as a separate and distinct taxable entity with its own vault rent account, as designated by the Chief Financial Officer, and, unless the context requires otherwise, for purposes of this part shall be deemed to be the owner of the property abutting public space in which any vault is located.
+
+  (3) A notice of proposed land assessment relating to the vault rent account shall be given to the responsible condominium unit owners’ association by March 1st before the beginning of the applicable vault rent year. Only the land values of comparable multi-family residential properties shall be used in determining land values for vault rent purposes of residential condominiums.
+
+  (4) The assessed value of the land derived for purposes of billing the vault rent may be appealed as provided under § 47-825.01a(d), (e), and (g); except, that for the purposes of this section any references in that section to an owner shall be deemed to be references to a responsible condominium unit owners’ association.
+
+  (5) The Chief Financial Officer may correct or change any land assessment relating to the vault rent account for which a responsible condominium unit owners’ association is responsible as under the circumstances and subject to the conditions in § 47-825.01a(f); except, that the reference to:
+
+    (A) Tax years shall be deemed to be a reference to vault rent years;
+
+    (B) Owner shall be deemed to be a reference to a responsible condominium unit owners’ association; and
+
+    (C) The owner’s address of record shall be deemed to be a reference to the responsible condominium unit owners’ mailing address of record as maintained by the Chief Assessor of the Office of Tax and Revenue.
+
+(c) Where vault rent is assessed against any owner other than a responsible condominium owners’ association, the Mayor may adjust any utilization factor or area of the vault level under the circumstances, subject to the conditions in § 47-825.01a(f); except, that the reference to tax years shall be deemed to be a reference to vault rent years.
+
+## § 10-1103.03 Fixed by Council; waiver.
+
+Each owner of property abutting public space in which a vault is located shall pay an annual rent fixed from time to time by the Council of the District of Columbia for such vault, but such annual rent shall not be less than $10, and such rent shall be subject to collection from said owner in the manner prescribed by this part, regardless of whether any use is made of such vault, and regardless of the extent of any use; provided, that no rent for any rental year for a vault shall be charged to the owner of abutting property if said owner, prior to July 1st of such year, has notified the Mayor in writing that he has abandoned such vault and has performed such work as may be required by the District in connection with the sealing off or filling of such vault, or both.
+
+## § 10-1103.04 Annual payment required; refunds.
+
+(a) Except as provided in subsections (d) and (d-1) of this section, the owner of property abutting public space in which any vault is located, as such owner may be recorded in the real estate assessment records of the District, shall pay the rent established in accordance with this part for such vault and any charges levied under § 10-1103.07(a). Such rent and charges shall be payable annually for the vault rent year and shall be payable in full on or before the later of 30 days after the date the vault rent bill was mailed or September 15 of the vault rent year. In the case of vaults constructed between July 1st and January 1st of any year, one-half of the annual rent for any such vault, shall be payable in full prior to the 1st of January immediately following the completion of such vault. In the case of vaults constructed between January 1st and July 1st of the succeeding year, no rent shall be charged for any vault completed within such period, but the owner of the property abutting the public space in which such vault is located shall, prior to the 1st of July immediately following the completion of any such vault, pay in full the annual rent for such vault, for the rental year commencing on such July 1st. Interest at the rate of 1 per centum for each month or part thereof shall be charged in every case in which rent is not paid on or before the date on which any payment required by this section shall become due.
+
+(b) In the event the Mayor requires or allows any person using subsurface public space under the authority of this part to vacate, voluntarily or involuntarily, all or part of any space for which rent has been paid, the Mayor is authorized to refund so much of such prepaid rent as may be represented by the amount of space so vacated and by the length of time remaining in the period for which rent was paid; provided, that the Mayor may deduct from such prepayment any amount due the District in compensation for expenses to the District in connection with the use or abandonment of said space.
+
+(c) Each level of a vault shall be treated as a separate vault for purposes of computing annual rent. Annual rental shall be computed on the basis of the assessed value (“A.V.”) per square foot of the abutting land multiplied by the area of the vault level in square feet (“Area”) multiplied by a utilization factor (“U.F.”), otherwise expressed as (A.V.) x (Area) x (U.F.).
+
+The utilization factors shall be:
+
+(1) First Level: One and two-tenths percent (1.2%);
+
+(2) Each Level Thereafter: Three-tenths of one percent (0.30%).
+
+(c-1) Notwithstanding subsection (c) of this section, rent per fuel oil tank shall be $100; provided, that the Council may adjust the amount of rent per fuel oil tank pursuant to § 10-1104.01.
+
+(d)
+
+  (1) Notwithstanding subsection (a) of this section, an owner of property, including air rights, abutting public space occupied by a vault constructed under the portions of F Street, N.W., and G Street, N.W., between 2nd Street, N.W., and 3rd Street, N.W., and the portions of 2nd Street, N.W., and 3rd Street, N.W., between F Street, N.W., and G Street, N.W., shall not be required to pay the rent required by subsection (a) of this section during the period described in paragraph (2) of this subsection if:
+
+    (A) The vault abuts and is constructed as part of the improvements constructed pursuant to the land disposition agreement to be entered into pursuant to the Center Leg Freeway (Interstate 395) Fee and Air Rights Disposition Emergency Approval Resolution of 2007, effective July 10, 2007 (Res. 17-291; 54 DCR 7461) (“Center Leg improvements”);
+
+    (B) The owner (or a previous owner) has reconstructed F Street, N.W., and G Street, N.W., between 2nd Street, N.W., and 3rd Street, N.W. (“reconstructed streets”) in accordance with the standards and specifications of the District Department of Transportation and at no cost to the District; and
+
+    (C) The owner agrees to maintain the reconstructed streets at no cost to the District.
+
+  (2) A rent waiver granted under this subsection shall commence on the date that the Mayor accepts the reconstructed streets and shall terminate 14 calendar days after the date of a determination by that Mayor that:
+
+    (A) The Center Leg improvements have been substantially rebuilt or demolished for reasons other than fire, collapse, explosion, or act of God;
+
+    (B) The owner has failed to maintain the reconstructed streets in a safe condition and at no cost to the District, after such notice and opportunity to cure, if any, as may be provided in the permit; or
+
+    (C) The owner has violated a condition under which its vault construction permit was issued, after such notice and opportunity to cure, if any, as may be provided in the permit.
+
+  (3) Any vault serving, in whole or in part, real property exempt from taxation under § 47-1002(19) shall be exempt from vault rent.
+
+  (4) Any vault serving, in whole or in part, real property located at Square 287, Lot 812 shall be exempt from vault rent.
+
+(d-1) Notwithstanding subsection (a) of this section, the owner of Lot 1 in Square 1048-S (“property”) shall not be required to pay the rent required by subsection (a) of this section for any vault occupying the Virginia Avenue right-of-way abutting the property and constructed after July 23, 2010.
+
+(e) The owner shall have at least 30 days from the date of issuance of a bill to pay the rent.
+
+## § 10-1103.04a Overpayments.
+
+(a) If there is a payment of a rent that results in an overpayment, the overpayment shall be credited against other rent periods owed.
+
+(b) The Chief Financial Officer shall refund the rent payment less any other rent owing; provided, that the refund shall not be allowed after 3 years from the date the rent payment was made.
+
+(c) The owner may file a claim for a refund in the manner prescribed by the Chief Financial Officer.
+
+(d) The District shall pay interest on the overpayment beginning 90 days after the receipt of the claim for refund; provided, that for the rent originally due on June 30, 2008, interest on the overpayment shall not accrue before 180 days from the receipt of the claim for refund.
+
+(e) The interest payable by the District under subsection (d) of this section shall be at the rate provided in § 47-3310(c).
+
+(f) The Chief Financial Officer shall issue a final decision concerning the claim for a refund within 180 days from the date that the claim was filed. The owner may, within 45 days from either the date of the final decision or the expiration of the 180 days if no final decision issues, file suit in the Superior Court of the District of Columbia in the same manner and to the same extent as provided in §§ 47-3303 and 47-3304; provided, that the rent, including any interest, shall have first been paid.
+
+## § 10-1103.05 Removal of vault — Order by Mayor; failure to remove.
+
+(a) Whenever the Mayor determines that any vault is unsafe or is not in use, or the space occupied by such vault is required for street improvements, or the construction or extension of sewers, water mains, other public works, or public utility facilities, the Mayor is authorized to serve upon the owner of property abutting public space occupied by such vault an order requiring such owner to remove in whole or in part, reconstruct, repair, or close such vault by filling, sealing, or otherwise rendering unusable in a manner satisfactory to the Mayor. The failure or refusal of any such owner to comply with such order of the Mayor within the time specified in such order shall constitute a violation of this subchapter.
+
+(b) In the event that any owner of property abutting an unused or unsafe vault fails to remove in whole or in part, reconstruct, repair, or close the same by filling, sealing, or otherwise rendering unusable in a manner satisfactory to the Mayor within the time specified by him, the Mayor is authorized to apply to the Superior Court of the District of Columbia for, and the said Court is hereby authorized to issue, an order empowering the Mayor to enter upon the property of such owner for the purpose of performing such work as may be necessary in connection with the removal, reconstruction, repair, or closure of such vault, and the District and its officers and employees shall not be liable for any damage to real or personal property which may result from the performance of any such work, other than such damage as may be caused by the gross negligence of the District or of any of its officers or employees. Process in connection with the application for such order shall be served on the owner in accordance with the rules of said Court relating to the service of process in civil actions. In the event such owner is not to be found in the District after reasonable search and an affidavit to this effect is made on behalf of the District, such process may be served by publications for 1 day each week for 3 consecutive weeks in a newspaper of general circulation in the District, and, if service of process is by publication, a copy of such process and publication shall be sent to such owner by certified mail at his last known address as recorded in the real estate assessment records of the District.
+
+## § 10-1103.06 Removal of vault — Notice to owner; immediate action.
+
+Notwithstanding the provisions of the preceding section, whenever the Mayor finds that any vault or vault opening in such condition as to be imminently dangerous to persons or property, he shall immediately notify the owner, agent, or other person in charge of the private property abutting the public space in which such vault or vault opening is located, to cause such vault or vault opening to be made safe and secure. The person or persons so notified shall be allowed until 12:00 noon of the day following the service of such notice in which to commence making such vault or vault opening safe and secure; provided, that in a case where the public safety requires immediate action the Mayor may enter upon the private property abutting the public space in which such vault or vault opening is located, with such workmen and assistants as may be necessary, and cause such vault or vault opening to be made safe and secure. In any case in which the Mayor performs any work under the authority of this section, the cost to the District of performing such work shall be charged against the private property abutting the public space in which such vault or vault opening is located, and shall be collected in the manner provided by § 10-1103.07.
+
+## § 10-1103.07 Collection of rental payments; failure to make payments.
+
+(a) The Mayor shall take such action as he in his discretion considers necessary or desirable to secure the payment to the District of rents due and payable on vaults; interest on late rental payments; the cost of any advertising required by this part; the cost to the District of sealing off, removing in whole or in part, filling, reconstructing, repairing, or closing a vault or vault opening, or performing any other service in connection therewith; and interest at the rate of 1 per centum per month or part thereof in every case in which payment to the District for the cost of performing work authorized by this part is not made within 30 days after a bill for such cost shall have been rendered.
+
+(b) Charges authorized to be made by this part and not paid within 90 days after the close of the fiscal year in which such charges accrue shall be levied by the Mayor as a tax against the property abutting the public space in which a vault is located, such tax to be collected as provided in this section. Such tax shall include, without limitation, rents due and payable on vaults, interest on late rental payments, costs for sealing off, removing in whole or in part, filling, repairing, reconstructing, or closing a vault or vault opening, interest on late payments of such costs, and any advertising required by this part. The tax authorized to be levied and collected under this section may be paid without interest within 60 days from the date such tax was levied. Interest of one-half of 1 per centum for each month or part thereof shall be charged on all unpaid amounts from the expiration of 60 days from the date such tax was levied. Any such tax may be paid in 3 equal installments with interest thereon. If any such tax or part thereof shall remain unpaid after the expiration of 2 years from the date such tax was levied, the property against which said tax was levied may be sold for such tax or unpaid portion thereof with interest and penalties thereon at the next ensuing annual tax sale in the same manner and under the same conditions as property sold for delinquent general real estate taxes, if said tax with interest and penalties thereon shall not have been paid in full prior to said sale.
+
+(c)
+
+  (1) For vault years beginning after June 30, 2015, the Mayor, in the Mayor’s discretion, may seal off, remove in whole or in part, fill, reconstruct, repair, or close a vault or vault opening, or perform any other service in connection with a vault or vault opening that the Mayor considers necessary or appropriate; provided, that should the subject vault contain utility infrastructure, the Mayor shall confer with the affected utility before any modification to the vault about whether the planned activity would compromise the operations of the utility infrastructure system.
+
+  (2) The Chief Financial Officer shall levy a charge against the abutting property for the reasonable cost of action by the Mayor.
+
+(d)
+
+  (1) Beginning September 15, 2015, interest on any unpaid vault rent for any vault year and the charges authorized under subsection (a) of this section shall accrue at the rate set forth in § 47-811(c) per month or part thereof after the due date prescribed in § 10-1103.04.
+
+  (2) Except as provided in subsection (f) of this section, the abutting property for any vault located in the public space shall be sold by the Chief Financial Officer at a tax sale held under Chapter 13A of Title 47 [§ 47-1330 et seq.] for vault rent, charges, and interest that are delinquent as of the October 1st before the tax sale.
+
+  (3) Notwithstanding any other provision of law, delinquent vault rent, charges, and interest shall not be required to be certified for purposes of the tax sale and the lien priority of vault rents, charges, and interest shall be immediately junior to real property taxes.
+
+(e) Payments shall be applied to the oldest vault year owed, and within such year first to interest, then to charges, and then to rent.
+
+(f)
+
+  (1) When a responsible condominium unit owners’ association is billed for vault rent, charges, and interest and the rent, charges, and interest are not timely paid, the rent, charges, and interest shall constitute a delinquent tax to be collected against the responsible condominium unit owners’ association in accordance with Chapter 44 of Title 47 [§ 47-4401 et seq.], notwithstanding § 42-1901.04 or any other provision to the contrary. Liability shall follow to any subsequent or successor responsible condominium unit owners’ association or the resulting owners of any termination of the condominium, as the case may be, notwithstanding any other law to the contrary.
+
+## § 10-1103.07a Waiver and compromise; authority of the Chief Financial Officer.
+
+The Chief Financial Officer may:
+
+(1) Waive, in whole or in part, interest assessed pursuant to this subchapter in the interest of equity or in the public interest; or
+
+(2) Compromise any charge or vault rent assessed pursuant to this subchapter when, in the Chief Financial Officer’s judgment, there is reasonable doubt as to the liability of the owner against whom the vault rent was assessed or the collectability of the tax.
+
+## § 10-1103.08 Use of vault for utility installation or construction.
+
+(a) The Mayor is authorized to require that the use of a vault occupied or used under the authority of this subchapter shall be subject to the condition that the District shall have the right at any time to install or construct under, over, or through said vault any water pipe, gas pipe, sewer, conduit, other pipe, or other public or public utility underground construction that the Mayor may consider it necessary in the public interest to place in the space occupied by such vault, without compensation to the owner of the private property abutting the space in which such vault is located or to the person occupying or using such vault. Each person using or occupying a vault, upon notice from the Mayor that a water pipe, gas pipe, sewer, conduit, other pipe, or other public or public utility underground construction is to be introduced in the space occupied by such vault, shall commence to move, and forthwith remove, if necessary, any boiler, pipe, wall, beam, machinery, or construction in or pertaining to said vault, or any fixture or other thing therein, without cost to the District, so as to leave a space clear and sufficient in the judgment of the Mayor for the introduction and maintenance of any such underground construction or installation. The Mayor is further authorized to require each applicant for a permit to construct a vault in public space, as a condition precedent to the issuance of the permit, to agree for himself and his heirs and assigns that the Mayor shall have the right to enter upon the premises at any time for the inspection and proper maintenance or repair of any public underground construction or installation in such vault, and that in case there is any change in the street, roadway, or sidewalk above such vault, the vault shall be subject to a corresponding change, as directed by the Mayor, without expense to the District of Columbia.
+
+(b) In the event a person occupying or using a vault under the authority of this subchapter shall fail or refuse to perform or to permit the performance of any work required by the Mayor under the authority of subsection (a) of this section, the Mayor is authorized to apply to the Superior Court of the District of Columbia for, and said Court is hereby authorized to issue, an order empowering the Mayor to enter upon the private property abutting the public space in which such vault is located for the purpose of performing such work as may be necessary in connection with the construction or installation in such public space of any water pipe, gas pipe, sewer, conduit, other pipe, or other underground construction or installation that the Mayor may consider it necessary or desirable to place in such space, and the District and its officers and employees shall not be liable for any damage to real or personal property which may result from the performance of any such work, other than such damage as may be caused by the gross negligence of the District or of any of its officers or employees. Process in connection with the application for such order shall be served on the owner in accordance with the rules of said Court relating to the service of process in civil actions. In the event such owner is not to be found in the District after reasonable search and an affidavit to this effect is made on behalf of the District, such process may be served by publication for 1 day each week for 3 consecutive weeks in a newspaper of general circulation in the District, and, if service of process is by publication, a copy of such process and publication shall be sent to such owner by certified mail at his last known address as recorded in the real estate assessment records of the District. The cost to the District of performing such work, including, without limitation, the reasonable cost to the District of securing the court order authorized by this subsection and any advertising in connection therewith, shall be a charge which may be levied by the Mayor as a tax against the property abutting the public space in which a vault is located, to be collected in the manner authorized by § 10-1103.07.
+
+## § 10-1103.09 Vault abutting single- or two-family dwelling exempt from rental charge.
+
+Nothing contained in this part shall be construed as authorizing the Council of the District of Columbia to impose a rental charge for the use of any vault abutting real property on which is located a single- or two-family dwelling occupied solely for residential purposes, but any such vault shall otherwise be subject to the provisions of this part.
+
+## § 10-1103.10 Rules.
+
+The Chief Financial Officer, pursuant to subchapter I of Chapter 5 of Title 2 [§ 2-501 et seq.], may issue rules to implement the provisions of this part.
+
+## § 10-1104.01 Regulations authorized.
+
+The Council of the District of Columbia after public hearing is authorized to make and promulgate regulations to carry out the purposes of this subchapter. The regulations initially adopted by the Council under the authority of this section to carry out the purposes of part C of this subchapter shall become effective on the effective date of such sections, if, not less than 10 days prior to such date, the Council has adopted such regulations and printed a notice of such adoption in a newspaper of general circulation in the District. Otherwise, the regulations adopted by the Council under the authority of this section shall become effective 10 days after notice of their adoption has been printed in a newspaper of general circulation in the District.
+
+## § 10-1104.02 Insurance requirements.
+
+The Mayor shall, in connection with authorizing the use of any public space under the authority of this subchapter, require the person authorized to use such space, prior to any such use, to secure a policy of public liability and property damage insurance or other acceptable security providing for such minimum limits of liability as may be required by the Mayor. Any such insurance policy shall include the District and its officers and employees as additional parties insured and shall be cancellable only after 30 days written notice of such cancellation has been received by the Mayor. No such use of public space shall be authorized or continued for any period unless such insurance or other security is maintained in full force and effect during that period. Nothing herein contained shall be construed as requiring either the United States or the District to secure a policy of public liability and property damage insurance or other security covering any use of public space by either of the said governments under the authority of this subchapter.
+
+## § 10-1104.03 Service of orders and notices.
+
+(a) Any order or notice required by this subchapter to be served shall be deemed to have been served when served by any of the following methods:
+
+  (1) When forwarded by certified mail to the last known address of the owner as recorded in the real estate assessment records of the District, with return receipt, and such receipt shall constitute prima facie evidence of service upon such owner if such receipt is signed either by the owner or by a person of suitable age and discretion located at such address; provided, that valid service upon the owner shall be deemed effected:
+
+    (A) If such order or notice shall be refused by the owner and not delivered for that reason; or
+
+    (B) When delivered to the person to be notified; or
+
+    (C) When left at the usual residence or place of business of the person to be notified with a person of suitable age and discretion then resident or employed therein; or
+
+    (D) If no such residence or place of business can be found in the District by reasonable search, then if left with any person of suitable age and discretion employed at the office of any agent of the person to be notified, which agent has any authority or duty with reference to the land or tenement to which said order or notice relates; or
+
+    (E) If any such order or notice forwarded by certified mail be returned for reasons other than refusal, or if personal service of any such order or notice, as hereinbefore provided, cannot be effected, then if published for 1 day each week for 3 consecutive weeks in a daily newspaper published in the District; or
+
+    (F) If by reason of an outstanding unrecorded transfer of title the name of the owner in fact cannot be ascertained beyond a reasonable doubt, then if served on the owner of record in a manner hereinbefore provided.
+
+  (2) Any order or notice to a corporation shall, for the purposes of this subchapter, be deemed to have been served on such corporation if served on the president, secretary, treasurer, general manager, or any principal officer of such corporation in the manner hereinbefore provided for the service of orders or notices on natural persons holding property in their own right; and orders or notices to a foreign corporation shall, for the purposes of this subchapter, be deemed to have been served if served personally on any agent of such corporation, or if left with any person of suitable age and discretion residing at the usual residence or employed at the usual place of business of such agent in the District.
+
+(b) In case such order or notice is served by any method other than personal service, notice shall also be sent to the owner by ordinary mail.
+
+## § 10-1104.04 Enforcement; penalties.
+
+(a) A violation of this subchapter or a rule issued in accordance with this subchapter shall be enforced and adjudicated pursuant to Chapter 18 of Title 2 [§ 2-1801.01 et seq.] (“Civil Infractions Act”). The Mayor may also enforce a violation of this subchapter or a rule issued in accordance with this subchapter pursuant to § 50-921.19(a), (c), (d), (e), and (f).
+
+(b) A person who violates a provision of this subchapter may be punished by a fine not exceeding $100 or imprisonment for not more than 10 days.
+
+## § 10-1104.05 Deposit of rents collected.
+
+Repealed.
+
+## § 10-1104.06 Appropriations.
+
+Repealed.
+
+## § 10-1104.07 Separability.
+
+Repealed.
+
+## § 10-1104.08 Subchapter not to affect provisions of § 9-113.04.
+
+Nothing contained in this subchapter shall be construed to affect in any manner the provisions of § 9-113.04 [repealed] with respect to streets heretofore or hereafter dedicated in accordance with the provisions of such section, and to make use of the parking on any such street in accordance with the terms of the 4th proviso of such section, relating to the height of parking and the projection of buildings beyond the building line, the District’s right-of-way through said parking for sewers and water mains free of cost, and the use of the parking by the District for the construction of sidewalks.
+
+## § 10-1104.09 Effective dates.
+
+Repealed.
+
+## § 10-1121.01 Definitions.
+
+As used in this subchapter:
+
+(1) The term “Mayor” means the Mayor of the District of Columbia.
+
+(2) The term “District” means the District of Columbia.
+
+(3) The term “airspace” means the space above and below a street or alley under the jurisdiction of the Mayor.
+
+## § 10-1121.02 Mayor’s authority with respect to use of airspace.
+
+The Mayor, in conformity with the comprehensive plan for the National Capital prepared under § 2-1003, may:
+
+(1) Enter into leases for the use of airspace in the District to an extent not inconsistent with the use, operation, and maintenance of, any street or alley;
+
+(2) Use airspace for such public purposes as are authorized by law;
+
+(3) Enter into agreements with the federal government for the purpose of receiving grants or other financial assistance under the federal programs in connection with the construction, use or operation of any structure in airspace; and
+
+(4) Enter into agreements with the federal government to enable the federal government to construct federal buildings in the space above and below any street or alley, title to which is in the District.
+
+## § 10-1121.03 Terms and conditions to be included in leases.
+
+Any lease of airspace entered into under this subchapter shall provide:
+
+(1) That such airspace shall not be used to deprive any real property not owned by the lessee of easements of light, air, and access;
+
+(2) For a clearance of at least 15 feet between the recorded grade of a street or alley and the lowest portion of any structure (other than supporting columns) constructed over such street or alley;
+
+(3) That upon the expiration or termination of the lease of airspace the Mayor may require (at the expense of the lessee or his successor in interest) the removal of any structure constructed or erected in such airspace and the restoration of such airspace to its condition prior to the construction or erection of such structure;
+
+(4) That all the rights, duties, terms, conditions, agreements, and covenants set forth and contained in such lease shall run with the abutting real property owned by the lessee and shall apply to the lessee, his heirs, legal representatives, successors, and assignees;
+
+(5) That the lessee shall, at his expense, record a copy of the lease in the Office of the Recorder of Deeds of the District of Columbia;
+
+(6) For the payment of such rents and fees, and the posting of such bond or such other security, by the lessee, as the Mayor determines to be necessary or desirable; and
+
+(7) For such other terms and conditions as the Mayor determines to be necessary or desirable.
+
+## § 10-1121.04 Execution of airspace leases.
+
+The Mayor may execute a lease of airspace under this subchapter if:
+
+(1) The lessee of the airspace has a fee simple title to the real property abutting such airspace and the lease is for airspace which lies only within the frontages of such abutting real property which are directly opposite;
+
+(2) The Zoning Commission of the District of Columbia, after public hearing and after securing the advice and recommendations of the National Capital Planning Commission, has determined the use to be permitted in such airspace and has established regulations applicable to the use of such airspace consistent with regulations applicable to the abutting privately owned property, including limitations and requirements respecting the height of any structure to be erected in such airspace, offstreet parking and floor area ratios applicable to such structure, and easements of light, air, and access;
+
+(3) The lessee has submitted to the Mayor, for his review and approval, plans, elevations, sections, a description of the texture, material, and method of construction of the exterior walls, and a scale model, of any structure to be erected in such airspace;
+
+(4) The Mayor with respect to any structure proposed to be constructed in an area subject to §§ 6-611.01 and 6-611.02, or §§ 6-1201 to 6-1205 has submitted to the Commission of Fine Arts for its review and recommendations, plans, elevations, sections, a description of the texture, material, and method of construction of the exterior walls, and a scale model, of any such structure; and
+
+(5) The Mayor, with respect to any structure proposed to be constructed over space utilized or to be utilized for the construction and operation of the subway of the Washington Metropolitan Area Transit Authority, has submitted to the Authority for its review and recommendations the plans, elevations, sections, and a scale model of any such structure.
+
+## § 10-1121.05 Removal or relocation of public or private facilities.
+
+The District shall not pay the cost of any removal or relocation of publicly or privately owned facilities in a street or alley in connection with the construction of a structure in airspace leased under this subchapter. No such facilities may be removed or relocated unless the Mayor has approved all arrangements for such removal or relocation.
+
+## § 10-1121.06 Applicability of zoning and other laws.
+
+Zoning laws and regulations and other laws and regulations applicable to the construction, use, and occupancy of buildings and premises, including building, electrical, plumbing, housing, health, and fire regulations, shall be applicable to structures constructed in airspace.
+
+## § 10-1121.07 Airspace and structures erected thereon deemed real property for purpose of taxation, water and sewer charges; exemptions.
+
+For the purposes of this subchapter, airspace and structures constructed or erected in airspace shall be deemed to be real property and shall be liable to assessment, taxation, and water and sewer service charges by the District from the beginning of the term or period of such lease. For the purposes of real property assessments and taxation, the value of airspace, other than any structure constructed or erected in airspace, shall be its fair market value. No tax or assessment shall be levied with respect to airspace or structures in airspace:
+
+(1) Occupied exclusively by the federal government or the District government;
+
+(2) Occupied and used by 1 or more organizations which, under § 47-1002, are exempt from real property taxation; or
+
+(3) Leased pursuant to section 4(a) of the Downtown Arena Revitalization Act of 2024.
+
+## § 10-1121.08 Deposit of rents, fees, taxes, assessments, sewer and water charges; payment of expenditures.
+
+(a) Except as provided by subsection (b) of this section, all collections, including rents and fees, received by the District under this subchapter shall be deposited in the Treasury of the United States in a trust fund, from which may be paid, in the same manner as is provided by law for other expenditures of the District, such expenditures as are necessary to carry out the purposes of this subchapter, including necessary expenses connected with the operation, maintenance, and disposition of property coming into the possession of the District by reason of a default under a lease entered into under this subchapter. The unobligated balance in such trust fund in excess of $100,000 as of the end of any fiscal year shall be deposited in the Treasury to the credit of such special funds or the General Fund of the District in such proportions as the Mayor may determine.
+
+(b) Taxes (including payments in lieu of taxes), special assessments, and sanitary sewer and water service charges shall be deposited directly to the respective funds to which such revenues are normally deposited.
+
+## § 10-1121.09 Restoration of airspace upon expiration or termination of lease.
+
+If, upon the expiration or termination of a lease of airspace under this subchapter: (1) the Mayor determines that any structure constructed or erected in such airspace should be removed or such airspace should be restored to its condition prior to the construction or erection of such structure; and (2) the lessee or his successor in interest, upon the request of the Mayor, fails, after a reasonable time, to remove such structure or to restore such airspace to its condition prior to the construction or erection of such structure; the Mayor may remove such structure and restore such airspace. The cost of such removal and restoration shall be assessed against the abutting properties as a tax. Such tax shall be collected in the manner prescribed by § 6-806, for the collection of amounts assessed as a tax under that section.
+
+## § 10-1121.10 Rules; enforcement.
+
+(a) The Mayor, pursuant to subchapter I of Chapter 5 of Title 2 [§ 2-501 et seq.], shall issue rules to implement the provisions of this subchapter.
+
+(b) A violation of this subchapter or a rule issued in accordance with this subchapter may be punished by imprisonment of not more than 90 days.
+
+(c) The Mayor may maintain an action in the Superior Court of the District of Columbia to enjoin any continuing violation of this subchapter or a rule issued in accordance with this subchapter.
+
+(d) Civil fines and penalties may be imposed as alternative sanctions for any infraction of the provisions of this subchapter or any rules promulgated under the authority of this subchapter, pursuant to Chapter 18 of Title 2 [§ 2-1801.01 et seq.] (“Civil Infractions Act”). Enforcement and adjudication of an infraction shall be pursuant to the Civil Infractions Act.
+
+(e) The Mayor may also enforce this subchapter or a rule issued in accordance with this subchapter pursuant to § 50-921.19(a), (c), (d), (e), and (f).
+
+## § 10-1121.11 Federal and District governments authorized to construct airspace structures.
+
+The federal government and District government are each authorized, without regard to the requirements of §§ 10-1121.03 through 10-1121.10, to construct any structure in airspace, subject to the following conditions:
+
+(1) The government proposing to construct any structure in airspace shall have fee simple title to real property abutting such real property;
+
+(2) The airspace to be occupied by such structure shall be only within the frontages of the real property abutting such airspace which are directly opposite;
+
+(3) The airspace to be occupied by such structure shall not be used to deprive any real property, not owned by the federal government or District government, of its easements of light, air, or access;
+
+(4) The construction of any such structure by the District government across a street or alley, the title to which is in the United States, shall be in accordance with an agreement between the Mayor and the Attorney General of the United States, subject to such terms and conditions as the Attorney General and the Mayor agree to include in the agreement;
+
+(5) Section 6-641.15 shall apply to the construction of any structure in such airspace by the federal government and, to the extent required by subsection (c) of § 2-1004, to the construction of any structure in such airspace by the District government;
+
+(6) Plans for the construction of any structure in such airspace by the federal government or the District government shall be subject to review by the National Capital Planning Commission in accordance with § 2-1004;
+
+(7) The construction of any such structure by the federal government or the District government shall be subject to the recommendations of the Commission of Fine Arts to the extent required by §§ 6-611.01 and 6-611.02 or §§ 6-1201 to 6-1205.
+
+## § 10-1121.12 Actions to recover use of leased airspace.
+
+If the federal government or the District government brings an action to recover the use of airspace leased under this subchapter, the government having title to the street or alley over or under which such airspace is located shall pay to the lessee of such airspace the fair market value of the remainder of his leasehold interest in such airspace. If the federal government recovers the use of airspace over or under a street to which it has title, the District government shall pay to the federal government an amount equal to the rents and fees received by the District government for the rental of such airspace or an amount equal to the fair market value of the remainder of the leasehold interest in such airspace, whichever is smaller.
+
+## § 10-1121.13 Area exempted from provisions of subchapter.
+
+This subchapter shall not apply to airspace within the area in the District bounded on the north by G Street Northeast and Northwest, on the south by G Street Southeast and Southwest, on the east by 11th Street Northeast and Southeast, and the west by 3rd Street Southwest and Northwest.
+
+## § 10-1141.01 Definitions.
+
+For the purposes of this subchapter, the term:
+
+(a)
+
+  (1) “Conduit” means any pipe or other hollow protective sleeve through which cable may be inserted.
+
+  (2) “Private structure” means all privately-owned fixtures on public space or in the public rights of way.
+
+  (3) “Public rights of way” means the surface, the air space above the surface (including air space immediately adjacent to a private structure located on public space or in a public right of way), and the area below the surface of any public street, bridge, tunnel, highway, lane, path, alley, sidewalk, or boulevard used pursuant to District law for public services, including rail lines and electric, natural gas, water, sewer, and communication utilities.
+
+  (4) “Public space” means all the publicly-owned property between the property lines on a street, park, or other public property as such property lines are shown on the records of the District, and includes any roadway, tree space, sidewalk, or parking between such property lines.
+
+  (5) “Public structure” means all publicly-owned fixtures on the public space and in the public rights of way.
+
+## § 10-1141.02 Applicability.
+
+Sections 10-1141.03 to 10-1141.05 shall not apply to:
+
+(a)
+
+  (1) The rental of:
+
+    (A) Public space for use as a sidewalk cafe, enclosed flower or fruit stand, or for other retail purposes pursuant to §§ 10-1101.01 through 10-1102.02;
+
+    (B) Space for a vault pursuant to §§ 10-1103.01 through 10-1104.01; or
+
+    (C) Airspace for buildings, walkways, or other structures designed to be occupied by people on a regular basis, pursuant to subchapter II of this chapter; or
+
+  (2) The occupation or use of public space or public streets by a vendor pursuant to a license to vend which has been issued to the vendor by the Mayor pursuant to Chapter 1A of Title 37 [§ 37-131.01 et seq.].
+
+## § 10-1141.03 Permits for the occupation of public space, public rights of way, and public structures.
+
+(a) The Mayor may issue permits to occupy or otherwise use public rights of way, public space, and public structures pursuant to this subchapter for any purpose, including the use of the foregoing for conduits, including conduits which occupy public space, or a public right of way on April 9, 1997.
+
+(b) The Mayor may issue permits to occupy public space, public rights of way, and public structures pursuant to this subchapter without regard to whether the permittee owns the property abutting the public space, public right of way, or public structure which is the subject of the permit. The permits shall be subject to the terms and conditions set forth in any agreement entered into by the Mayor and the permittee to carry out the purposes of this subchapter, and to any regulations promulgated pursuant to this subchapter.
+
+(c) The Mayor may revoke any permit issued pursuant to this subchapter at any time. In the event the Mayor requires any permittee to vacate all or any part of any public space, public right of way, or public structure for which a permit charge has been paid, the Mayor shall refund as much of the prepaid charge as may represent that portion of the permit which has been revoked.
+
+(d) Public space, public rights of way, and public structures which are the subject of a permit issued pursuant to this subchapter may be leased or subleased only with the express consent of the Mayor.
+
+(e) Upon the expiration or revocation of any permit issued pursuant to this subchapter, the Mayor may require, at the expense of the permittee, the immediate removal of any apparatus, structure, or device affixed or erected in public space or on a public right of way, or on a public structure, and the restoration of the public space, public right of way, or public structure to its condition prior to the issuance of the permit. If the permittee does not comply with the requirements of this section, the Mayor may remove any of the permittee’s property and the cost of such removal shall be borne by the permittee.
+
+(f) The Mayor shall require permittees blocking a sidewalk, bicycle lane, or other pedestrian or bicycle path to provide a safe accommodation for pedestrians and bicyclists.
+
+## § 10-1141.03a Waiver or reduction of permit fees for the occupation of public space, public rights of way, and public structures.
+
+(a) The Mayor may waive or reduce any permit fee, except for the application fee, to occupy or otherwise use public space, public rights of way, or public structures for a project that:
+
+  (1) Is conducted by a civic association or a Business Improvement District or Community Improvement District established pursuant to subchapter VIII of Chapter 12 of Title 2 [§ 2-1215.01 et seq.];
+
+  (2) In the Mayor’s determination, serves a public benefit;
+
+  (3) Does not impose costs on the District government; and
+
+  (4) Does not involve commercial sponsorship.
+
+(b) For the purposes of this section, the term "civic association" means an organization that is:
+
+  (1) Comprised of residents of the community within which the public space, public right of way, or public structure is located;
+
+  (2) Operated primarily for the improvement of the community within which the public space, public right of way, or public structure is located; and
+
+  (3) Exempt from taxation under section 501(c)(3) or (4) of the Internal Revenue Code of 1954, approved August 16, 1954 (68A Stat. 163; 26 U.S.C. § 501(c)(3), (4)).
+
+(c) The Mayor shall waive any permit fee, including the application fee and any public space rental fee to occupy or otherwise use public space, public rights of way, or public structures for any application related to the public restroom facility program established by § 10-1053.01.
+
+## § 10-1141.04 Rulemaking.
+
+The Mayor shall issue regulations to implement this subchapter. These regulations shall:
+
+(1) Provide for a nonrefundable application fee to be paid by any party applying for a permit pursuant to this subchapter. The fee shall be set in an amount to recoup some or all of the costs to the District of Columbia for reviewing the application;
+
+(2) Provide for the payment of a nondiscriminatory, fair, and equitable charge for any permit issued in accordance with this subchapter. The Mayor may allow a permittee to pay a fixed charge for a set period of time, pay an amount based upon the amount of the public right of way or public space used or occupied, pay an amount based upon a revenue sharing formula, or provide in-kind services to the District in lieu of a monetary payment, or the Mayor may require a permittee to pay a combination of these items. The regulations may also provide for interest to be charged on late payments of any charges imposed pursuant to this subchapter;
+
+(3) Generally establish categories of use and the extent to which public space, public rights of way, and public structures may be used;
+
+(4) Establish and regulate the process through which any impact, modification, or damage to the public space, public-rights-of-way, or public structures may be compensated, which may include the establishment of user fees, including impact and other direct-use fees, charges, and penalties. The regulations shall include provisions governing the appropriate bonding and insurance requirements which must be satisfied by any party who receives a permit issued pursuant to this subchapter, and shall provide for any permittee to provide comprehensive indemnification to the District for any costs or damages which it incurs as a result of actions taken by the permittee in connection with the exercise of any rights or privileges granted in any permit issued pursuant to this subchapter;
+
+(5) Provide for the payment of a technology charge or other surcharge to be added to the fee for each permit issued under § 10-1141.03;
+
+(6) Treat the blockage of a sidewalk, bicycle lane, or other pedestrian or bicycle path the same as the closure of a lane of traffic, and in these cases apply similar regulations as that of a closure of a lane of traffic for each permit issued under § 10-1141.03;
+
+(7) Define “safe accommodation,” as it appears in paragraph (8) of this section and in § 10-1141.03, in consultation with the Bicycle Advisory Council and the Pedestrian Advisory Council, which definition shall apply to all permittees and shall ensure the safe and expedient passage of pedestrians and bicyclists; and
+
+(8) Require permittees to submit for approval by the Mayor a traffic management plan that addresses safe accommodation for pedestrians and bicyclists before the issuance of a permit by the Mayor under § 10-1141.03.
+
+## § 10-1141.04a Dedication of public rights-of-way user fees, charges, and penalties.
+
+Repealed.
+
+## § 10-1141.05 Inspection and audit of books and records.
+
+The Mayor shall require a permittee to maintain specific books, records, and accounts. All books, records, and accounts of any permittee may be inspected by the Mayor, and may be inspected and audited by the District of Columbia Inspector General in order to determine whether the permittee has paid or will pay all amounts properly owed under any permit issued pursuant to this subchapter.
+
+## § 10-1141.06 Surcharge authorization.
+
+Each public utility company regulated by the Public Service Commission shall recover from its utility customers all lease payments which it pays to the District of Columbia pursuant to this title through a surcharge mechanism applied to each unit of sale and the surcharge amount shall be separately stated on each customer’s monthly billing statement.
+
+## § 10-1141.07 Enforcement.
+
+(a) Civil fines and penalties may be imposed as sanctions for any infraction of the provisions of this subchapter or any rules issued in accordance with this subchapter, pursuant to Chapter 18 of Title 2 [§ 2-1801.01 et seq.] (“Civil Infractions Act”). Enforcement and adjudication of an infraction shall be pursuant to the Civil Infractions Act.
+
+(b) The Mayor may also enforce this subchapter or any rules issued in accordance with this subchapter pursuant to § 50-921.19(a), (c), (d), (e), and (f).
