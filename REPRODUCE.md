@@ -5,32 +5,27 @@
 ```sh
 mkdir -p dc/cache && cp build/build.py build/docs.py build/tool.py dc/ && cd dc
 python build.py fetch                  # repo metadata, and two git clones (all cached)
-python build.py repo ../rebuilt --ref publication/2026-05-23.2026-10-27
+python build.py repo ../rebuilt --ref publication/2026-05-23.2026-11-04
 git -C ../rebuilt log --format=%H      # the same commits, with the same hashes
 ```
 
-The history was built from `publication/2026-05-23.2026-10-27` at commit `08f220516b9eab297629753d8a2b8be02fb82c17` of law-xml-codified and from law-xml at commit
-`ad61a5193324fa0818d9a7bf1aec8e71197121e8`. Both repositories keep growing; a later clone gives the same history up to 2026-10-27 as
-long as those commits are used (`--ref <commit>` works too). The last commit before the documentation is `c86553b84d5c67455c369cd036c6569aa3022e92`.
+The history was built from `publication/2026-05-23.2026-11-04` at commit `930a8937e2a6dc7174c002bdb74c128b27fd56f0` of law-xml-codified and from law-xml at commit
+`4bf03a58c3cb98cb1ff8923ed5d5f2af7738e643`. Both repositories keep growing; a later clone gives the same history up to 2026-11-04 as
+long as those commits are used (`--ref <commit>` works too). The last commit before the documentation is `8de5e4b8405dfb5bb7ba33790933aadb666bc7d3`.
 
 ## Sources
 
-| What | Where | Requests | Retrieved |
-| --- | --- | ---: | --- |
-| Repository metadata and READMEs (for the licence statement; none is present) | `https://api.github.com/repos/DCCouncil/<repo>` and `/readme`, for law-xml, law-xml-codified, law-html | 5 | 2026-10-28 |
-| The code at every publication | `git clone --mirror https://github.com/DCCouncil/law-xml-codified` (105.4 MB on disk) | 1 clone (2 HTTP requests) | 2026-10-28 |
-| The laws and acts (short title, effective date, Register citation) | `git clone --mirror https://github.com/DCCouncil/law-xml` (155.2 MB on disk) | 1 clone (2 HTTP requests) | 2026-10-28 |
+| What | Where | Retrieved |
+| --- | --- | --- |
+| Repository metadata and READMEs (for the licence statement; none is present) | `https://api.github.com/repos/DCCouncil/<repo>` and `/readme`, for law-xml, law-xml-codified, law-html | 2026-10-28 |
+| The code at every publication | `git clone --mirror https://github.com/DCCouncil/law-xml-codified` (106.8 MB on disk) | 2026-10-28 (updated by later fetches) |
+| The laws and acts (short title, effective date, Register citation) | `git clone --mirror https://github.com/DCCouncil/law-xml` (155.5 MB on disk) | 2026-10-28 (updated by later fetches) |
 
 Nothing was read from code.dccouncil.gov. `build/DATA-SHA256SUMS` lists the sha256 of every HTTP response, of the
 `git ls-tree` listing of the code at each publication commit (which pins every file by its git hash), and of every law
-file read (sha256 of that list: `c777ec0d3b6171509fb9bb5541de997f03727ecc4ad72a7f36a4bec734650070`).
+file read (sha256 of that list: `a1885f8c3165a482d8efddb317311cbdaed119c29c15ef23d3ac5b9013e401ca`).
 
-- **Not used.** The site's footer says: "The codes and laws on this website are in the public domain. Please do not
-  scrape. Instead, bulk download the HTML or XML", linking to the GitHub repositories used here.
-
-  No archive, tarball, raw, tree, commits or branches page was requested. Requests were made one at a time. User agent
-  for HTTP: `Mozilla/5.0 (compatible; Lexifina state law history; +https://lexifina.com/watch)`; for git: `git/2
-  (Lexifina state law history; +https://lexifina.com/watch)`.
+- Nothing else on github.com was requested.
 
 ## The build, step by step
 
@@ -38,13 +33,13 @@ file read (sha256 of that list: `c777ec0d3b6171509fb9bb5541de997f03727ecc4ad72a7
    compared the rendering with every text node of its source XML, character for character with whitespace removed: no
    section differs.
 3. `python build.py repo <out>` wrote the history with `git fast-import` (git 2.46.0.windows.1), then the documentation commit,
-   dated 2026-10-27.
+   dated 2026-11-04.
 
 `build/build.py` has git blob `5b5be7f956926c9b778cf95a5a25d18ecb7dbdd4`, the same file as `scripts/state-law/dc/build.py`.
 
 ## Decisions made by hand
 
-1. **The publications.** law-xml-codified has 396 dated publications on the first-parent line of its
+1. **The publications.** law-xml-codified has 399 dated publications on the first-parent line of its
    newest branch (the publisher rebuilt the whole series on 2026-05-23; its trees match the older `publication/2021-10-18.*`
    branches on every date sampled). Three older branches (2023-11-05, 2025-04-02, 2025-04-09) are not in the rebuilt
    series and are not used; their changes appear in the next publication. Where a day had two publications, the later is
