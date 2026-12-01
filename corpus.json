@@ -1,12 +1,12 @@
 {
   "corpus": "us/district-of-columbia/statutes",
   "code": "DC",
-  "name": "Code of the District of Columbia",
-  "label": "D.C. Code",
+  "name": "District of Columbia law: the code, session laws, the administrative code, the register and court rules",
+  "label": "District of Columbia law",
   "language": "en",
-  "history_from": "2021-10-18",
-  "record_to": "2026-11-04",
-  "record_note": "The D.C. Code at each of the DC Council's 399 dated publications from 2021-10-18 to 2026-11-04, via DCCouncil/law-xml-codified; built 2026-10-28.",
+  "history_from": "1981-10-09",
+  "record_to": "2026-12-01",
+  "record_note": "The D.C. Code at each of the DC Council's 399 dated publications from 2021-10-18 to 2026-11-04, via DCCouncil/law-xml-codified; built 2026-10-28. Lexifina's US acquisition run of 2026-11-30 to 2026-12-01 added versions to this record (most of its session laws, rules, register, court-rule and city-code files): one commit per legal document version, dated by its In-force trailer, with In-force-basis saying where the date comes from and Source naming the page; copies taken from a secondary publisher say so in the author ('(secondary copy)') and the commit notes. On 2026-12-01 the companion repositories lexifina/united-states-district-of-columbia-regulations-law, lexifina/united-states-district-of-columbia-session-laws-law were merged into this one by in-force date and archived; the history before the merge is kept read-only in lexifina/united-states-district-of-columbia-law-pre-2026-12.",
   "in_force_trailer": "In-force",
   "baseline_trailer": "Consolidated",
   "has_future_branch": false,
@@ -24,5 +24,9 @@
     "file": "(title-[0-9A-Z]+)/([0-9][0-9A-Za-z.-]*)\\.md",
     "cites": "§ ?{n}([^0-9a-zA-Z.:-]|\\.([^0-9a-zA-Z]|$)|$)"
   },
-  "tool": "tools/dc.py"
+  "tool": "tools/dc.py",
+  "path": "united-states/district-of-columbia/statutes",
+  "coverage": "7,505 dated versions of 30,049 files from 1981-10-09 to 2026-12-01: code 24,401 files; session laws 2,604 files, 2015-2026; administrative code 1,926 files; register 1,062 files, 2017-2026; court rules 56 files",
+  "history": "in-force",
+  "checked_on": "2026-12-01"
 }
