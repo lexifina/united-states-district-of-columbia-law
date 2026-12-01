@@ -1,0 +1,15 @@
+## Rules of Professional Conduct
+
+### Rule 3.1: Meritorious Claims and Contentions
+
+A lawyer shall not bring or defend a proceeding, or assert or controvert an issue therein, unless there is a basis in law and fact for doing so that is not frivolous, which includes a good-faith argument for an extension, modification, or reversal of existing law. A lawyer for the defendant in a criminal proceeding, or for the respondent in a proceeding that could result in involuntary institutionalization, shall, if the client elects to go to trial or to a contested fact-finding hearing, nevertheless so defend the proceeding as to require that the government carry its burden of proof.
+
+Comment
+
+[1] The advocate has a duty to use legal procedure for the fullest benefit of the client’s cause, but also a duty not to abuse legal procedure. The law, both procedural and substantive, establishes the limits within which an advocate may proceed. However, the law is not always clear and never is static. Accordingly, in determining the proper scope of advocacy, account must be taken of the law’s ambiguities and potential for change. [2] The filing of an action or defense or similar action taken for a client is not frivolous merely because the facts have not first been fully substantiated or because the lawyer expects to develop vital evidence only by discovery. Lawyers, however, are required to inform themselves about the facts of their clients’ cases and the applicable law and determine that they can make good faith arguments in support of their clients’ positions. Such action is not frivolous even though the lawyer believes that the client’s position ultimately will not prevail. The action is frivolous if the lawyer is unable either to make a good-faith argument on the merits of the action taken or to support the action taken by a good-faith argument for an extension, modification, or reversal of existing law. [3] In criminal cases or proceedings in which the respondent can be involuntarily institutionalized, such as juvenile delinquency and civil commitment cases, the lawyer is not only permitted, but is indeed required, to put the government to its proof whenever the client elects to contest adjudication. The lawyer’s obligations under this rule are subordinate to federal or state law that entitles a defendant in a criminal matter to the assistance of counsel in presenting a claim or contention that otherwise would be prohibited by this rule.
+
+This site uses essential cookies that include tracking technologies to assist with navigation and your ability to provide feedback, analyze your use of our products and services, assist with our promotional and marketing efforts, and provide content from third parties. View Privacy Policy
+
+This site uses essential cookies that include tracking technologies to assist with navigation and your ability to provide feedback, analyze your use of our products and services, assist with our promotional and marketing efforts, and provide content from third parties. View Privacy Policy
+
+Accept
