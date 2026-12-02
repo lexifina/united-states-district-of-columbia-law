@@ -25,7 +25,7 @@
     "cites": "§ ?{n}([^0-9a-zA-Z.:-]|\\.([^0-9a-zA-Z]|$)|$)"
   },
   "tool": "tools/dc.py",
-  "path": "united-states/district-of-columbia/statutes",
+  "path": "united-states/district-of-columbia/acts",
   "coverage": "7,505 dated versions of 30,049 files from 1981-10-09 to 2026-12-01: code 24,401 files; session laws 2,604 files, 2015-2026; administrative code 1,926 files; register 1,062 files, 2017-2026; court rules 56 files",
   "history": "in-force",
   "checked_on": "2026-12-01"

@@ -6,7 +6,7 @@
 </picture>
 
 
-Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the law of District of Columbia, United States, which global-law reads at `united-states/district-of-columbia/statutes/`.
+Part of [lexifina/global-law](https://github.com/lexifina/global-law), one git history for every country's law: this is the law of District of Columbia, United States, which global-law reads at `united-states/district-of-columbia/acts/`.
 
 The text of the D.C. Code, section by section, with a commit for each change between the DC Council's dated
 publications of the code, from 2021-10-18 to 2026-11-04. Where a section's history notes name the law that
