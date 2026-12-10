@@ -71,5 +71,5 @@ file read (sha256 of that list: `a1885f8c3165a482d8efddb317311cbdaed119c29c15ef2
 
 The code that builds this repository was written with AI tools. No model output is used as legal text.
 
-Every word comes from the DC Council's XML; every date from its publications and its History notes; every law's title
-from law-xml. The work has not been reviewed line by line by a lawyer.
+Every word comes from the DC Council's XML; every date from its publications and its History notes; every law's title from law-xml. The work
+has not been reviewed line by line by a lawyer.

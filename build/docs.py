@@ -189,8 +189,7 @@ file read (sha256 of that list: `{i['data_sha256']}`).
 
 ## What AI models did
 
-This repository was built on 28 October 2026 in **Claude Code**, Anthropic's coding tool, by the model **Claude Opus
-5.5** (model id `claude-opus-5-5`), from a goal set by the user at Lexifina: to bring all US law into git, in the same
+This repository was built on 28 October 2026 by an AI model, from a goal set by the user at Lexifina: to bring all US law into git, in the same
 form as the US Code history. The model wrote `build/build.py`, `tools/dc.py` and these documents and ran the commands
 above. **No model wrote or edited any legal text, and no model is called when the history is built.** Every word comes
 from the DC Council's XML; every date from its publications and its History notes; every law's title from law-xml. The
