@@ -25,8 +25,6 @@ Nothing was read from code.dccouncil.gov. `build/DATA-SHA256SUMS` lists the sha2
 `git ls-tree` listing of the code at each publication commit (which pins every file by its git hash), and of every law
 file read (sha256 of that list: `a1885f8c3165a482d8efddb317311cbdaed119c29c15ef23d3ac5b9013e401ca`).
 
-- Nothing else on github.com was requested.
-
 ## The build, step by step
 
 2. `python build.py check 6` rendered every section at six publications (the first, the last and four between) and
